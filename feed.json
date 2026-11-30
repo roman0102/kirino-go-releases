@@ -1,0 +1,237 @@
+{
+  "schema_version": 1,
+  "updated_at": "2026-11-30T11:10:00Z",
+  "featured_poster": {
+    "id": "ash-chronicles-spotlight",
+    "badge": {
+      "en": "FEATURED ON KIRINOLOOT",
+      "zh": "KIRINOLOOT 主推海报",
+      "ja": "KIRINOLOOT 注目ポスター",
+      "ko": "KIRINOLOOT 추천 포스터"
+    },
+    "title": {
+      "en": "Ash Chronicles · Dark-Fantasy RPG System Pack",
+      "zh": "灰烬编年史 · 暗黑奇幻 RPG 数值与剧情样板",
+      "ja": "灰燼年代記 · ダークファンタジー RPG 設計パック",
+      "ko": "잿빛 연대기 · 다크 판타지 RPG 시스템 팩"
+    },
+    "subtitle": {
+      "en": "Complete 4-layer ruleset with elemental priority matrix, egglog infinite-combo detector, story deadlock replay & custom Wasm combat formula.",
+      "zh": "完整 4 层规则模板：属性相克矩阵、egglog 无限资源环检测、剧情死锁回放与自定义 Wasm 战斗公式，打开即可二创。",
+      "ja": "属性相性マトリクス・egglog 無限ループ検証・ストーリー閉塞再生・Wasm 計算式を備えた 4 層テンプレート。",
+      "ko": "속성 상성 매트릭스, egglog 무한 루프 검증, 스토리 데드락 재생 및 Wasm 전투 수식이 포함된 4계층 템플릿."
+    },
+    "author": "KirinoLoot Studio",
+    "genre": "roguelike-rpg",
+    "accent": "amber",
+    "image_url": null,
+    "cta_url": "https://kirinoloot.com/go",
+    "kpack_url": null,
+    "action_kind": "showcase"
+  },
+  "community_packs": [
+    {
+      "id": "roguelike-deckbuilder-guard",
+      "title": {
+        "en": "Deckbuilder Infinite-Combo Guard Starter",
+        "zh": "卡牌肉鸽 · 防永动机数值模板",
+        "ja": "デッキ構築ローグライク · 無限コンボ防止パック",
+        "ko": "덱빌딩 로그라이크 · 무한 콤보 방지 팩"
+      },
+      "author": "KirinoLoot Community",
+      "genre": "deckbuilder",
+      "tags": ["cards", "egglog", "mana-hp"],
+      "summary": {
+        "en": "Pre-wired mana, draw, and relic trigger invariants for Slay-style card games.",
+        "zh": "内置法力、过牌与遗物触发红线，专门拦截跨牌无限永动机。",
+        "ja": "マナ・ドロー・遺物連鎖の不変条件を事前設定したカードゲーム向けパック。",
+        "ko": "마나·드로우·유물 연쇄 불변식을 미리 구성한 카드 게임 스타터 팩."
+      },
+      "kpack_url": null,
+      "detail_url": "https://kirinoloot.com/go#schema"
+    },
+    {
+      "id": "excel-to-godot-loot-bridge",
+      "title": {
+        "en": "Excel / Godot .tres Equipment Balance Bridge",
+        "zh": "Excel & Godot 装备表直连校验模板",
+        "ja": "Excel / Godot 装備データ連携テンプレート",
+        "ko": "Excel / Godot 장비 밸런스 연동 템플릿"
+      },
+      "author": "KirinoLoot Community",
+      "genre": "rpg-tools",
+      "tags": ["excel", "godot", "kpack"],
+      "summary": {
+        "en": "Drop in existing .xlsx or .tres item tables to audit rarity curves in 5 ms.",
+        "zh": "直接导入现有 .xlsx 或 .tres 装备表，5 毫秒跑完稀有度预算红线。",
+        "ja": "既存の .xlsx や .tres 装備表を取り込み、5 ms でレア度予算上限を一括検証。",
+        "ko": "기존 .xlsx 또는 .tres 아이템 표를 가져와 5ms 만에 희귀도 상한을 검증."
+      },
+      "kpack_url": null,
+      "detail_url": "https://kirinoloot.com/go#cli"
+    }
+  ],
+  "patch_notes": [
+    {
+      "version": "0.1.0-preview.5",
+      "date": "2026-11-30",
+      "title": {
+        "en": "Public Auto-Update Channel & Live Start Hub Feed Ready",
+        "zh": "公开版自动更新通道与在线开始页资讯源正式打通",
+        "ja": "公開自動アップデート配信チャネルとライブスタート画面に対応",
+        "ko": "공개 자동 업데이트 채널 및 실시간 시작 허브 피드 연동 완료"
+      },
+      "highlights": {
+        "en": [
+          "Dedicated public release channel (roman0102/kirino-go-releases) enables unauthenticated 1-click signed self-updates for every desktop user",
+          "Start Hub featured poster, community .kpack feed & patch notes now stay live online with zero login required",
+          "Includes all v0.1.0-preview.4 features: Tauri v2 minisign auto-updater, 3D voxel Kirino Purple & Mint icon & 4 genre starter templates"
+        ],
+        "zh": [
+          "正式切换至独立的公开分发通道（kirino-go-releases）：所有下载安装的用户无需任何登录或配置，即可在软件内直接检查新版并一键签名静默升级",
+          "启动页主推海报、社区 .kpack 推荐与版本日志正式支持公开在线拉取（离线仍自动无感兜底）",
+          "完整包含三维紫绿像素新图标、4 套泛用工程模板、左侧核心联动/按需模块提示与全平台签名安装包"
+        ],
+        "ja": [
+          "専用の公開配布リポジトリ（kirino-go-releases）に対応し、すべてのユーザーがログイン不要でアプリ内自動アップデートを実行可能に",
+          "スタートハブの注目ポスター・更新履歴のオンライン取得に対応（オフライン自動フォールバック付）"
+        ],
+        "ko": [
+          "전용 공개 배포 채널(kirino-go-releases) 연동으로 모든 사용자가 별도 로그인 없이 앱 내 서명 자동 업데이트 가능",
+          "시작 허브 추천 포스터 및 패치 노트 실시간 온라인 동기화 지원"
+        ]
+      }
+    },
+    {
+      "version": "0.1.0-preview.4",
+      "date": "2026-11-30",
+      "title": {
+        "en": "Signed In-App Silent Self-Updater Unlocked",
+        "zh": "正式启用 Tauri v2 签名原地静默自动更新",
+        "ja": "署名済みアプリ内ワンクリック自動アップデートを有効化",
+        "ko": "서명된 앱 내 원클릭 자동 업데이트 정식 활성화"
+      },
+      "highlights": {
+        "en": [
+          "Minisign updater keys enabled in CI — every release from v0.1.0-preview.4 onward signs bundles and publishes latest.json",
+          "Supports 1-click in-app download progress, cryptographic verification & automatic relaunch for both preview and stable builds",
+          "Includes the new 3D voxel Kirino Purple & Mint brand icon, 4 genre starter templates & linked-vs-optional sidebar hints"
+        ],
+        "zh": [
+          "已正式接入 Tauri v2 官方更新签名密钥并自动生成 latest.json —— 从本版起，未来所有新版均可直接在软件内一键进度条下载、验签并自动重启升级",
+          "同时兼容预览版（preview）与正式版的客户端原地热升级，彻底告别手动去网页下载覆盖安装",
+          "完整包含三维紫绿像素新图标、4 套泛用工程模板与左侧核心联动/可选模块提示"
+        ],
+        "ja": [
+          "Tauri v2 公式署名アップデートを有効化 — v0.1.0-preview.4 以降はアプリ内でダウンロード・検証・自動再起動が完了します",
+          "プレビュー版・安定版の両方でアプリ内ダイレクト更新に対応"
+        ],
+        "ko": [
+          "Tauri v2 공식 서명 자동 업데이트 활성화 — v0.1.0-preview.4부터 앱 내에서 다운로드·검증·자동 재시작이 가능합니다",
+          "프리뷰 버전과 정식 버전 모두 앱 내 원클릭 업데이트 지원"
+        ]
+      }
+    },
+    {
+      "version": "0.1.0-preview.3",
+      "date": "2026-11-30",
+      "title": {
+        "en": "3D Voxel Brand Icon, 4 Starter Templates & Clear Linked vs Optional Modules",
+        "zh": "全新三维紫绿像素图标、4 套泛用工程模板与「核心联动 / 按需可选」侧边栏",
+        "ja": "3D ボクセル新アイコン・4 種のスターターテンプレート・連動/任意モジュール表示",
+        "ko": "3D 복셀 브랜드 아이콘, 4종 스타터 템플릿 및 연동/선택 모듈 구조 개선"
+      },
+      "highlights": {
+        "en": [
+          "Brand-new 3D voxel K+GO emblem in Kirino royal purple (#6b33d2) & loot mint (#2edba8) across OS icons, TopBar & web",
+          "4 ready-to-edit starter templates (Universal RPG Skills, Pure Stats Tables, Card Deckbuilder, Branching Story/AVG)",
+          "Sidebar clearly separates Linked Core (01 ⇄ 02) from Standalone Optional modules (03/04/05) with 1-click enablement",
+          "Release installer filenames now include the exact release tag (e.g. Kirino.Go_v0.1.0-preview.3_x64-setup.exe)"
+        ],
+        "zh": [
+          "全链路换装全新 Kirino 紫 + 薄荷绿三维像素 K·GO 图标（桌面端 .ico/.icns、软件内顶栏与官网同步更新）",
+          "新增 4 套开箱即用泛用模板：通用 RPG 技能数值（自带可直改火球术/寒冰箭/旋风斩）、纯数值表、卡牌肉鸽、多分支剧情",
+          "左侧导航明确区分「核心数值联动（01 ⇄ 02）」与「独立可选模块（03/04/05）」，每页增加适用游戏与联动关系提示条，未启用模块支持一键加示例",
+          "全平台安装包文件名自动带上完整版本号标签，不再混淆不同测试版"
+        ],
+        "ja": [
+          "Kirino パープル × ミントの 3D ボクセル新アイコンを全プラットフォーム・UI・Web に統一適用",
+          "4 種のスターターテンプレート（汎用 RPG スキル数値 / 純数値表 / デッキ構築 / 分岐ストーリー）を追加",
+          "左ナビを「連動コア (01 ⇄ 02)」と「任意モジュール (03/04/05)」に整理し用途ヒント・ワンクリック有効化を実装",
+          "インストーラー名にリリースバージョンを自動付与し判別しやすく改善"
+        ],
+        "ko": [
+          "Kirino 퍼플 + 민트 3D 복셀 K·GO 새 아이콘을 OS 설치 파일, 앱 상단바 및 웹에 일괄 적용",
+          "4종 스타터 템플릿(범용 RPG 스킬 수치 / 순수 수치 표 / 카드 덱빌딩 / 분기 스토리) 추가",
+          "좌측 메뉴를 '핵심 연동(01 ⇄ 02)'과 '독립 선택 모듈(03/04/05)'로 구분하고 용도 안내 바 및 원클릭 활성화 추가",
+          "모든 설치 파일 이름에 릴리스 버전 태그가 자동 포함되도록 개선"
+        ]
+      }
+    },
+    {
+      "version": "0.1.0-preview.2",
+      "date": "2026-11-30",
+      "title": {
+        "en": "Start Hub, In-App Updater & KirinoLoot Showcase Feed",
+        "zh": "全新启动开始页、软件内更新中心与 KirinoLoot 精选海报推送",
+        "ja": "スタートハブ・アプリ内更新センター・KirinoLoot 注目配信を追加",
+        "ko": "시작 허브, 앱 내 업데이트 센터 및 KirinoLoot 추천 포스터 피드 추가"
+      },
+      "highlights": {
+        "en": [
+          "New Start Hub with clear New Project / Import / Open / 20s Demo entry cards & Recent Projects",
+          "Built-in KirinoLoot Featured Poster & Community .kpack showcase panel (works offline & online)",
+          "Built-in Update Center with live version checks, patch notes & Tauri v2 in-app self-updater"
+        ],
+        "zh": [
+          "新增独立启动开始页：新建项目 / 导入 Excel·Godot·.kpack / 打开本地 / 20 秒样板一目了然",
+          "首页右侧集成 KirinoLoot 主推海报与社区 .kpack 精选窗口（支持一键下载模板，离线自动兜底）",
+          "内置软件更新中心与补丁日志：支持一键检查更新、原地下载升级并自动重启"
+        ],
+        "ja": [
+          "新規作成・インポート・開く・20 秒デモが一目でわかるスタート画面と最近のプロジェクト一覧",
+          "KirinoLoot 注目ポスターとコミュニティ .kpack テンプレート紹介パネルを統合（オフライン対応）",
+          "アプリ内更新センターとパッチノートを実装（Tauri v2 自動更新・進捗表示対応）"
+        ],
+        "ko": [
+          "새 프로젝트 / 가져오기 / 열기 / 20초 데모 카드와 최근 프로젝트가 보이는 시작 허브 추가",
+          "KirinoLoot 추천 포스터 및 커뮤니티 .kpack 쇼케이스 패널 통합 (오프라인 폴백 지원)",
+          "앱 내 업데이트 센터 및 패치 노트 구현 (Tauri v2 원클릭 자동 업데이트 지원)"
+        ]
+      }
+    },
+    {
+      "version": "0.1.0-preview.1",
+      "date": "2026-11-30",
+      "title": {
+        "en": "4 Languages, Excel/Godot Importers, .kpack Templates & 3-Device Licensing",
+        "zh": "英中日韩 4 语、Excel/Godot 导入、.kpack 创作者模板与 3 台设备授权",
+        "ja": "4 言語対応・Excel/Godot 取込・.kpack テンプレート・3 台買い切り認証",
+        "ko": "4개 언어 지원, Excel/Godot 가져오기, .kpack 템플릿 및 3대 기기 라이선스"
+      },
+      "highlights": {
+        "en": [
+          "Native EN / 中文 / 日本語 / 한국어 UI & website switcher",
+          "Import Excel (.xlsx), CSV, Godot (.tres) & JSON; export Godot, JSON, CSV & SHA-256 .kpack",
+          "Slimmed TopBar, human-first diagnostics with collapsible proof, CLI + 7-tool MCP server"
+        ],
+        "zh": [
+          "桌面端与官网同步支持英 / 中 / 日 / 韩四语切换",
+          "支持导入 Excel (.xlsx) / CSV / Godot (.tres) / JSON；导出 Godot / JSON / CSV 与独有 .kpack 模板",
+          "顶栏轻量化、人话优先告警 + 折叠证明、CLI + 7 工具 MCP Server 与 3 台设备永久买断授权"
+        ],
+        "ja": [
+          "デスクトップ UI・公式サイトともに英/中/日/韓 4 言語に完全対応",
+          "Excel・CSV・Godot (.tres)・JSON 取込および Godot・JSON・CSV・.kpack 出力を実装",
+          "軽量トップバー、分かりやすい診断表示、CLI + 7 ツール MCP サーバーを搭載"
+        ],
+        "ko": [
+          "데스크톱 앱 및 공식 페이지 모두 영/중/일/한 4개 언어 완벽 지원",
+          "Excel/CSV/Godot(.tres)/JSON 가져오기 및 Godot/JSON/CSV/.kpack 내보내기 지원",
+          "경량 상단바, 이해하기 쉬운 진단 카드, CLI + 7개 도구 MCP 서버 탑재"
+        ]
+      }
+    }
+  ],
+  "submit_url": "https://kirinoloot.com/go"
+}
