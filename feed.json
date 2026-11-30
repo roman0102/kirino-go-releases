@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-11-30T11:10:00Z",
+  "updated_at": "2026-11-30T14:40:00Z",
   "featured_poster": {
     "id": "ash-chronicles-spotlight",
     "badge": {
@@ -25,50 +25,70 @@
     "genre": "roguelike-rpg",
     "accent": "amber",
     "image_url": null,
-    "cta_url": "https://kirinoloot.com/go",
+    "cta_url": "https://kirinoloot.com/go#packs",
     "kpack_url": null,
     "action_kind": "showcase"
   },
   "community_packs": [
     {
-      "id": "roguelike-deckbuilder-guard",
+      "id": "rpg-skills-starter",
       "title": {
-        "en": "Deckbuilder Infinite-Combo Guard Starter",
-        "zh": "卡牌肉鸽 · 防永动机数值模板",
-        "ja": "デッキ構築ローグライク · 無限コンボ防止パック",
-        "ko": "덱빌딩 로그라이크 · 무한 콤보 방지 팩"
+        "en": "Universal RPG Skills & Gear Starter",
+        "zh": "通用 RPG 技能与装备样板包",
+        "ja": "汎用 RPG スキル＆装備スターター",
+        "ko": "범용 RPG 스킬 & 장비 스타터"
       },
-      "author": "KirinoLoot Community",
+      "author": "KirinoLoot Studio",
+      "genre": "rpg",
+      "tags": ["rpg", "skills", "items", "quests"],
+      "summary": {
+        "en": "5 editable skills, 4 weapons, 3 heroes, 2 combo rules & 3 quests — verified 0 errors (CC0-1.0, Free Demo ready).",
+        "zh": "含火球术等 5 个可直改技能、4 件武器、3 位英雄、2 条连招与 3 个任务节点，实测 0 错误，免费版可直接导入。",
+        "ja": "5 スキル・4 武器・3 ヒーロー・2 コンボ規則・3 クエスト収録。検証エラー 0 件（無料版対応）。",
+        "ko": "편집 가능한 스킬 5종, 무기 4종, 영웅 3명, 콤보 2개, 퀘스트 3개 포함. 오류 0건 검증 (무료 데모 지원)."
+      },
+      "kpack_url": "https://raw.githubusercontent.com/roman0102/kirino-go-releases/main/packs/rpg-skills-starter.kpack",
+      "detail_url": "https://kirinoloot.com/go#packs"
+    },
+    {
+      "id": "roguelike-deck-guard",
+      "title": {
+        "en": "Roguelike Deckbuilder Loop Guard",
+        "zh": "卡牌肉鸽 · 防永动机样板包",
+        "ja": "デッキ構築ローグライク防衛パック",
+        "ko": "로그라이크 덱빌딩 루프 가드"
+      },
+      "author": "KirinoLoot Studio",
       "genre": "deckbuilder",
       "tags": ["cards", "egglog", "mana-hp"],
       "summary": {
-        "en": "Pre-wired mana, draw, and relic trigger invariants for Slay-style card games.",
-        "zh": "内置法力、过牌与遗物触发红线，专门拦截跨牌无限永动机。",
-        "ja": "マナ・ドロー・遺物連鎖の不変条件を事前設定したカードゲーム向けパック。",
-        "ko": "마나·드로우·유물 연쇄 불변식을 미리 구성한 카드 게임 스타터 팩."
+        "en": "6 cards, 2 classes & 4 egglog-verified card/relic rules ready to catch infinite mana & draw combos.",
+        "zh": "含 6 张卡牌、2 个职业与 4 条直连 egglog 的卡牌/遗物规则，专门用于拦截跨牌无限资源永动机。",
+        "ja": "6 カード・2 クラス・egglog 検証済み 4 連連鎖ルールを収録。無限マナ・ドローを事前検知。",
+        "ko": "카드 6장, 클래스 2종 및 egglog 검증 완료 카드·유물 규칙 4개 수록. 무한 콤보를 사전 차단합니다."
       },
-      "kpack_url": null,
-      "detail_url": "https://kirinoloot.com/go#schema"
+      "kpack_url": "https://raw.githubusercontent.com/roman0102/kirino-go-releases/main/packs/roguelike-deck-guard.kpack",
+      "detail_url": "https://kirinoloot.com/go#packs"
     },
     {
-      "id": "excel-to-godot-loot-bridge",
+      "id": "branching-avg-chronicle",
       "title": {
-        "en": "Excel / Godot .tres Equipment Balance Bridge",
-        "zh": "Excel & Godot 装备表直连校验模板",
-        "ja": "Excel / Godot 装備データ連携テンプレート",
-        "ko": "Excel / Godot 장비 밸런스 연동 템플릿"
+        "en": "Branching Story & Mystery AVG Starter",
+        "zh": "多分支悬疑剧情 · AVG 样板包",
+        "ja": "分岐ミステリーストーリー / AVG",
+        "ko": "분기 미스터리 스토리 / AVG"
       },
-      "author": "KirinoLoot Community",
-      "genre": "rpg-tools",
-      "tags": ["excel", "godot", "kpack"],
+      "author": "KirinoLoot Studio",
+      "genre": "narrative",
+      "tags": ["story", "avg", "fsm", "endings"],
       "summary": {
-        "en": "Drop in existing .xlsx or .tres item tables to audit rarity curves in 5 ms.",
-        "zh": "直接导入现有 .xlsx 或 .tres 装备表，5 毫秒跑完稀有度预算红线。",
-        "ja": "既存の .xlsx や .tres 装備表を取り込み、5 ms でレア度予算上限を一括検証。",
-        "ko": "기존 .xlsx 또는 .tres 아이템 표를 가져와 5ms 만에 희귀도 상한을 검증."
+        "en": "4 cast characters, 6 mystery chapters & 2 bounded-BFS verified hidden endings (13 world states).",
+        "zh": "含 4 位角色、6 个悬疑章节与 2 个已验证可达的隐藏结局（13 个世界状态），一键体验 E04 防死锁回放。",
+        "ja": "4 キャラ・6 チャプター・有界 BFS で到達確認済みの隠しエンド 2 種（13 状態）を収録。",
+        "ko": "캐릭터 4명, 챕터 6개 및 유계 BFS로 도달성이 검증된 히든 엔딩 2종(13개 상태) 수록."
       },
-      "kpack_url": null,
-      "detail_url": "https://kirinoloot.com/go#cli"
+      "kpack_url": "https://raw.githubusercontent.com/roman0102/kirino-go-releases/main/packs/branching-avg-chronicle.kpack",
+      "detail_url": "https://kirinoloot.com/go#packs"
     }
   ],
   "patch_notes": [
