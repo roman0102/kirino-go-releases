@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-11-30T14:40:00Z",
+  "updated_at": "2026-12-01T13:15:00Z",
   "featured_poster": {
     "id": "ash-chronicles-spotlight",
     "badge": {
@@ -92,6 +92,38 @@
     }
   ],
   "patch_notes": [
+    {
+      "version": "0.1.0",
+      "date": "2026-12-01",
+      "title": {
+        "en": "Kirino Go v0.1.0 Official Launch — Perpetual Licensing, 3 Starter .kpack Packs & Full 4-Platform Binaries",
+        "zh": "Kirino Go v0.1.0 正式版发布：买断制离线授权、3 套官方 .kpack 样板包与全平台签名安装包",
+        "ja": "Kirino Go v0.1.0 正式リリース：買い切りオフライン認証・3 種の公式 .kpack テンプレート・全プラットフォーム対応",
+        "ko": "Kirino Go v0.1.0 정식 출시: 영구 오프라인 라이선스, 공식 .kpack 스타터 3종 및 전 플랫폼 서명 빌드"
+      },
+      "highlights": {
+        "en": [
+          "Production Ed25519 perpetual licensing enabled via Creem: activate up to 3 transferable devices once, then compile & export 100% offline forever",
+          "Three official CC0-1.0 downloadable starter .kpack projects (RPG Skills, Roguelike Deckbuilder Guard & Branching AVG) verified at 0 errors",
+          "Full signed desktop installers (Windows x64, macOS Apple Silicon & Intel, Linux x64) + standalone 7-tool kirino CLI/MCP binaries with in-app self-updater"
+        ],
+        "zh": [
+          "正式启用生产级 Ed25519 买断授权（Creem 结账即发 Key）：支持最多 3 台设备自助激活与解绑换机，激活后永久纯离线运行",
+          "配套上线 3 套官方 CC0-1.0 可导入 .kpack 样板包（RPG 技能装备、卡牌防永动机、多分支悬疑 AVG），免费版可直接零门槛体验",
+          "全平台正式签名发布（Windows x64 / macOS Silicon & Intel / Linux x64 桌面端 + 独立 7 工具 kirino CLI/MCP），并支持软件内静默自动更新"
+        ],
+        "ja": [
+          "本番用 Ed25519 買い切りライセンス認証を正式有効化（最大 3 台まで端末移行可能・認証後は完全オフライン動作）",
+          "検証エラー 0 件の公式 CC0-1.0 .kpack スターター 3 種（RPG・デッキ構築・分岐 AVG）を配布開始",
+          "Windows / macOS (Apple Silicon & Intel) / Linux 向け署名済みインストーラーと単体 kirino CLI/MCP バイナリを同時公開"
+        ],
+        "ko": [
+          "프로덕션 Ed25519 영구 라이선스 정식 활성화 (최대 3대 기기 이전 가능 · 1회 인증 후 영구 오프라인 실행)",
+          "오류 0건 검증 완료 공식 CC0-1.0 .kpack 스타터 3종(RPG 스킬, 덱빌딩 루프 가드, 분기 AVG) 무료 배포",
+          "Windows / macOS (Apple Silicon & Intel) / Linux 정식 서명 설치 파일 및 독립 kirino CLI/MCP 바이너리 일괄 출시"
+        ]
+      }
+    },
     {
       "version": "0.1.0-preview.5",
       "date": "2026-11-30",
