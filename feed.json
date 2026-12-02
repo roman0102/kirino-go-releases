@@ -113,6 +113,38 @@
   ],
   "patch_notes": [
     {
+      "version": "0.2.1",
+      "date": "2026-12-02",
+      "title": {
+        "en": "Native Unreal Engine 5 Export — DataTables (JSON/CSV) & C++ USTRUCT Header",
+        "zh": "v0.2.1 原生支持 Unreal Engine 5 导出：DataTable（JSON/CSV）与 C++ USTRUCT 结构体头文件",
+        "ja": "v0.2.1 Unreal Engine 5 ネイティブ出力：DataTable（JSON/CSV）＆ C++ USTRUCT ヘッダー対応",
+        "ko": "v0.2.1 Unreal Engine 5 네이티브 내보내기: DataTable(JSON/CSV) 및 C++ USTRUCT 헤더 지원"
+      },
+      "highlights": {
+        "en": [
+          "Free 1-click Unreal Engine 5 exporter (`dist/unreal/`): generates `DT_KirinoEntities.json`/`.csv`, `DT_KirinoStoryNodes.json`, `DT_KirinoElements.json`, `DT_KirinoMechanics.json`, and `KirinoWorldInit.json`",
+          "Auto-generates compilable `Source/KirinoGeneratedTypes.h` (`FTableRowBase` BlueprintType USTRUCTs + `KirinoConstants`) for 30-second C++ & Blueprint DataTable binding",
+          "Supports `[export.unreal] out_dir` in `kirino.toml` for direct live-reimport into your UE5 `Content/` folder, plus CLI `--target unreal` and MCP `kirino_export(target=\"unreal\")`"
+        ],
+        "zh": [
+          "新增 100% 免费 Unreal Engine 5 原生导出器（`dist/unreal/`）：一键输出 `DT_KirinoEntities.json`/`.csv`、`DT_KirinoStoryNodes.json`、`DT_KirinoElements.json`、`DT_KirinoMechanics.json` 与 `KirinoWorldInit.json`",
+          "自动生成可直接编译的 UE5 C++ 头文件 `Source/KirinoGeneratedTypes.h`（全套 `FTableRowBase` 蓝图结构体 + `KirinoConstants`），支持 C++ 与纯蓝图项目 30 秒接入",
+          "支持在 `kirino.toml` 中配置 `[export.unreal] out_dir` 直出到 UE5 `Content/` 目录触发一键 Reimport 热更新；CLI（`--target unreal`）与 MCP 同步支持"
+        ],
+        "ja": [
+          "Unreal Engine 5 ネイティブ出力（無料）を追加：`DT_KirinoEntities.json`/`.csv`、`DT_KirinoStoryNodes.json`、`DT_KirinoElements.json`、`DT_KirinoMechanics.json`、`KirinoWorldInit.json` を一括生成",
+          "UE5 用 C++ ヘッダー `Source/KirinoGeneratedTypes.h`（`FTableRowBase` BlueprintType 構造体 + `KirinoConstants`）を自動出力し、C++・ブループリント双方で即座に DataTable 化可能",
+          "`kirino.toml` の `[export.unreal] out_dir` で UE5 `Content/` への直接出力＆ワンクリック Reimport に対応（CLI `--target unreal`・MCP も対応）"
+        ],
+        "ko": [
+          "Unreal Engine 5 네이티브 무료 내보내기 추가: `DT_KirinoEntities.json`/`.csv`, `DT_KirinoStoryNodes.json`, `DT_KirinoElements.json`, `DT_KirinoMechanics.json`, `KirinoWorldInit.json` 일괄 생성",
+          "컴파일 가능한 `Source/KirinoGeneratedTypes.h`(`FTableRowBase` BlueprintType 구조체 + `KirinoConstants`) 자동 생성으로 C++ 및 블루프린트 프로젝트 즉시 연동",
+          "`kirino.toml`의 `[export.unreal] out_dir` 설정으로 UE5 `Content/` 직접 출력 및 원클릭 Reimport 지원(CLI `--target unreal` 및 MCP 포함)"
+        ]
+      }
+    },
+    {
       "version": "0.2.0",
       "date": "2026-12-02",
       "title": {
