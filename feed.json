@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-01T13:15:00Z",
+  "updated_at": "2026-12-02T09:15:00Z",
   "featured_poster": {
     "id": "ash-chronicles-spotlight",
     "badge": {
@@ -30,6 +30,26 @@
     "action_kind": "showcase"
   },
   "community_packs": [
+    {
+      "id": "otome-starlight-vows",
+      "title": {
+        "en": "Starlight Vows · Otome & Scenario Starter",
+        "zh": "星海誓约 · 乙女多男主情景样板包",
+        "ja": "星海の誓い · 乙女・恋愛シナリオスターター",
+        "ko": "별빛의 서약 · 오토메 시나리오 스타터"
+      },
+      "author": "KirinoLoot Studio",
+      "genre": "otome-scenario",
+      "tags": ["otome", "romance", "affection", "renpy", "h5"],
+      "summary": {
+        "en": "3 cast characters, 4 balanced gifts, numeric affection proofs (E04), dialogue lines & 1-click Ren'Py / playable H5 export (CC0-1.0, free).",
+        "zh": "含 3 位角色、4 件礼物预算表、数值好感可达性证明（E04）与双男主隐藏真结局，支持一键导出 Ren'Py 与双击即玩的离线 H5 试玩页。",
+        "ja": "3 攻略キャラ・4 ギフト表・数値好感度到達検証（E04）・2 隠しエンド収録。Ren'Py ＆ H5 試遊出力対応（無料）。",
+        "ko": "공략 캐릭터 3명, 선물 4종, 수치 호감도 증명(E04), 히든 엔딩 2종 수록. Ren'Py 및 H5 플레이테스트 무료 출력 지원."
+      },
+      "kpack_url": "https://raw.githubusercontent.com/roman0102/kirino-go-releases/main/packs/otome-starlight-vows.kpack",
+      "detail_url": "https://kirinoloot.com/go#packs"
+    },
     {
       "id": "rpg-skills-starter",
       "title": {
@@ -92,6 +112,42 @@
     }
   ],
   "patch_notes": [
+    {
+      "version": "0.2.0",
+      "date": "2026-12-02",
+      "title": {
+        "en": "Free Major Upgrade — Otome & Scenario Toolkit, Offline Novel/Script Import & Ren'Py / Playable H5 Export",
+        "zh": "v0.2.0 免费重磅更新：乙女 / 情景剧本工具包、小说与 Ren'Py 离线导入、一键导出 Ren'Py 与网页试玩 H5",
+        "ja": "v0.2.0 無料大型アップデート：乙女・シナリオツールキット、小説/脚本オフライン取込、Ren'Py＆H5 試遊出力",
+        "ko": "v0.2.0 무료 대형 업데이트: 오토메·시나리오 툴킷, 소설/대본 오프라인 가져오기 및 Ren'Py / H5 시연 내보내기"
+      },
+      "highlights": {
+        "en": [
+          "Numeric affection & stat proofs in E04: catches impossible true endings with exact shortfall math (e.g. 'requires >= 80, max reachable across all routes: 75, short by 5')",
+          "100% offline Novel & Script Importer (.md, .txt chapters & Ren'Py .rpy) with 1-click AI Novel-to-Script prompt for free prose conversion",
+          "Free 1-click exporters for runnable Ren'Py (script.rpy) & standalone offline playable H5 visual novel pages (index.html) with live affection HUD & undo",
+          "New 5th built-in starter template (Otome & Romance Scenario) + official free CC0 pack `otome-starlight-vows.kpack`"
+        ],
+        "zh": [
+          "E04 剧情状态机正式支持数值好感度与属性运算：自动算出全剧理论最高好感，直接报错提示「真结局需 >= 80，全路径最高仅 75（差 5 分）」并回放最优攻略路线",
+          "新增 100% 离线「小说 / 剧本导入器」：支持轻剧本 Markdown、纯文本小说章节与已有 Ren'Py (.rpy) 直接导入校验，内置一键复制 AI 拆小说提示词",
+          "免费新增双导出器：一键导出可直接运行的 Ren'Py 剧本（script.rpy）与双击即玩的单文件离线 H5 互动试玩页（自带好感度条、撤销与开发者透视锁定结局）",
+          "新增第 5 套内置「乙女 / 恋爱情景剧」模板与第 4 套官方免费样板包 `otome-starlight-vows.kpack`，全版本免费开放"
+        ],
+        "ja": [
+          "E04 ストーリー検証が数値好感度に対応：「必要 80 に対し全ルート最大到達 75（5 不足）」をミリ秒単位で証明",
+          "Markdown 脚本・小説 TXT・Ren'Py (.rpy) の完全オフライン取込と、AI 小説変換プロンプトを標準搭載",
+          "すぐ動く Ren'Py (script.rpy) とブラウザ単体で遊べるオフライン H5 試遊ページ (.html) の無料出力に対応",
+          "第 5 の標準テンプレート「乙女・恋愛シナリオ」および無料公式パック `otome-starlight-vows.kpack` を追加"
+        ],
+        "ko": [
+          "E04 스토리 검증기에 수치 호감도 증명 추가: '필요 80 대비 전체 경로 최대 도달 75 (5 부족)'를 즉시 탐지",
+          "Markdown 대본·소설 TXT·Ren'Py(.rpy) 완전 오프라인 가져오기 및 AI 소설 변환 프롬프트 원클릭 복사 지원",
+          "바로 실행되는 Ren'Py(script.rpy) 및 오프라인 단일 파일 H5 플레이테스트(.html) 무료 내보내기 추가",
+          "5번째 기본 템플릿 '오토메·로맨스 시나리오' 및 무료 공식 팩 `otome-starlight-vows.kpack` 포함"
+        ]
+      }
+    },
     {
       "version": "0.1.0",
       "date": "2026-12-01",
