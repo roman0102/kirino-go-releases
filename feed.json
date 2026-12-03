@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-02T09:15:00Z",
+  "updated_at": "2026-12-03T07:45:00Z",
   "featured_poster": {
     "id": "ash-chronicles-spotlight",
     "badge": {
@@ -112,6 +112,42 @@
     }
   ],
   "patch_notes": [
+    {
+      "version": "0.3.0",
+      "date": "2026-12-03",
+      "title": {
+        "en": "Visual World Bible Studio, Pre-Production Grill-Me Wizard, 1-Click UE5/Godot Sync & E05 Delivery Audit",
+        "zh": "v0.3.0 免费旗舰升级：可视化档案工作台（角色卡/道具栏/技能树）、开工前立项访谈、UE5/Godot 一键智能联动与 E05 打包体检",
+        "ja": "v0.3.0 無料大型アップデート：ビジュアル設定資料スタジオ、制作前ヒアリング、UE5/Godot ワンクリック同期＆ E05 納品監査",
+        "ko": "v0.3.0 무료 대형 업데이트: 비주얼 아카이브 스튜디오, 착수 전 기획 인터뷰, UE5/Godot 원클릭 동기화 및 E05 납품 감사"
+      },
+      "highlights": {
+        "en": [
+          "New Visual World Bible Studio (`00 World Bible`): inspect & inline-edit Character Cards, rarity-coded Inventory Grids (with 1-click E01 Safe ATK Clamp), and Skill/Mechanic Combo Flows — all losslessly synced to `.toml`",
+          "Pre-Production Grill-Me Design Blueprint: choose genre, reference games, camera perspective, character style (Stylized 3D / HD Chibi / Pixel / 2D), combat loop & map scope to derive exact `KirinoEngineProfile.json` + tailored Codex / Claude Code prompts",
+          "One-Click Smart Engine Bridge (UE5 & Godot 4): binds `.uproject` or `project.godot`, copies `KirinoGeneratedTypes.h`, emits `Scripts/kirino_ue5_sync.py` batch DataTable importer, and idempotently patches `DefaultGame.ini` (`DirectoriesToAlwaysCook`) or Godot `[autoload] KirinoDB`",
+          "Built-in `E05` Engine Preflight & Post-Build Delivery Audit across Desktop UI, CLI (`kirino sync-engine` / `kirino audit-engine`) and 9-tool MCP server (`kirino_sync_engine` / `kirino_audit_engine`)"
+        ],
+        "zh": [
+          "全新「00 档案工作台」：角色卡、稀有度道具/装备栏（含 E01 超预算一键回调安全上限）、技能树与机制连招流可视化微调，无损回写 `.toml` 并自动扫描未建卡的剧情登场人物",
+          "内置「开工前立项访谈 (Grill-Me)」：在同步引擎前点选游戏类型、对标参考游戏、镜头视角、角色表现（支持风格化 3D 建模防纸片人）、玩法循环与地图范围，自动推导引擎镜头配置与专属 Codex / Claude Code 施工指令",
+          "UE5 & Godot 4 一键智能联动：绑定 `.uproject` 自动写入 `Source/<Module>/KirinoGeneratedTypes.h`、生成 `Scripts/kirino_ue5_sync.py` 批量自动导入脚本，并幂等修补 `DefaultGame.ini` 打包白名单（Godot 自动注册 `[autoload] KirinoDB`）",
+          "内置三阶段 `E05` 方案与打包交付体检（同步前完整性、引擎预检、打包后 EXE/Pak/缺资源日志扫描），桌面端、CLI 与 9 工具 MCP Server 全线免费开放"
+        ],
+        "ja": [
+          "ビジュアル設定資料スタジオ（キャラカード・装備欄・スキル＆コンボ流）を新設。E01 予算超過のワンクリック安全補正や未登録キャラの自動検出に対応",
+          "制作前ヒアリング（Grill-Me）を搭載：ジャンル・参考ゲーム・カメラ・キャラ表現（3D モデル / HD ちび / ドット / 2D）を選ぶだけで `KirinoEngineProfile.json` と専用 Codex / Claude Code プロンプトを自動生成",
+          "UE5 / Godot 4 ワンクリック同期：`KirinoGeneratedTypes.h` 配置、`Scripts/kirino_ue5_sync.py` 一括インポーター生成、`DefaultGame.ini` の `DirectoriesToAlwaysCook` や Godot `[autoload]` を自動パッチ",
+          "3 段階 `E05` プリフライト＆ビルド後納品監査をデスクトップ・CLI（`sync-engine` / `audit-engine`）・9 ツール MCP サーバーへ無料搭載"
+        ],
+        "ko": [
+          "비주얼 아카이브 스튜디오 신설: 캐릭터 카드, 희귀도 장비함(E01 안전 상한 원클릭 조정 포함), 스킬·콤보 연쇄를 무손실 TOML 동기화로 직관 편집",
+          "착수 전 기획 인터뷰(Grill-Me): 장르·참고 게임·카메라·캐릭터 표현(3D 모델/HD 2D/픽셀)·전투 루프를 선택해 엔진 프로파일과 맞춤형 Codex/Claude Code 프롬프트 자동 생성",
+          "UE5 / Godot 4 원클릭 동기화: `KirinoGeneratedTypes.h` 복사, `Scripts/kirino_ue5_sync.py` 일괄 임포터 생성, `DefaultGame.ini` Cook 화이트리스트 및 Godot `[autoload]` 자동 패치",
+          "3단계 `E05` 엔진 프리플라이트 및 패키징 빌드 감사를 데스크톱·CLI·9개 MCP 도구에 100% 무료 탑재"
+        ]
+      }
+    },
     {
       "version": "0.2.1",
       "date": "2026-12-02",
