@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-03T07:45:00Z",
+  "updated_at": "2026-12-04T07:05:00Z",
   "featured_poster": {
     "id": "ash-chronicles-spotlight",
     "badge": {
@@ -109,9 +109,101 @@
       },
       "kpack_url": "https://raw.githubusercontent.com/roman0102/kirino-go-releases/main/packs/branching-avg-chronicle.kpack",
       "detail_url": "https://kirinoloot.com/go#packs"
+    },
+    {
+      "id": "crestfall-oath-d20",
+      "title": {
+        "en": "Crestfall: Oath of the d20 · UE 5.8 D&D 5e Card Strategy Pack",
+        "zh": "圣徽谷：二十面誓约 · UE 5.8 战棋卡牌实战样板包",
+        "ja": "クレストフォール：二十面の誓約 · UE 5.8 D&D 5e カード戦略パック",
+        "ko": "크레스트폴: 20면체의 서약 · UE 5.8 D&D 5e 카드 전략 팩"
+      },
+      "author": "KirinoLoot Studio",
+      "genre": "dnd-card-strategy",
+      "tags": ["ue5", "dnd-5e", "cards", "homm", "e05-verified"],
+      "summary": {
+        "en": "Shipped UE 5.8 Win64 Shipping showcase (E05 15/15 PASS): 11 heroes/units/bosses, 8 artifacts, 10 D&D 5e spell cards, 6 verified combos & 2 reachable valley endings.",
+        "zh": "完整打通 UE 5.8 Win64 Shipping 发行版（官方 E05 15/15 PASS）的实战样板：11 位英雄/兵种/Boss、8 件宝物、10 张 D&D 5e 法术卡、6 条连招与双结局沙盘。",
+        "ja": "UE 5.8 Win64 Shipping 納品実証済み（公式 E05 15/15 PASS）：11 ユニット・8 宝物・10 D&D 5e 魔法カード・6 コンボ＆ 2 エンド収録。",
+        "ko": "UE 5.8 Win64 Shipping 출시 실증 완료(공식 E05 15/15 PASS): 11 유닛·8 보물·10 D&D 5e 주문 카드·6 콤보 및 2 엔딩 수록."
+      },
+      "kpack_url": "https://raw.githubusercontent.com/roman0102/kirino-go-releases/main/packs/crestfall-chronicles.kpack",
+      "detail_url": "https://kirinoloot.com/go#showcase"
     }
   ],
   "patch_notes": [
+    {
+      "version": "0.4.0",
+      "date": "2026-12-04",
+      "title": {
+        "en": "v0.4.0 Four-Engine Ecosystem Release: Unity C# ScriptableObject, TypeScript / TapTap Maker MCP & 4-Engine Free E05 Audit",
+        "zh": "v0.4.0 四大引擎生态大版本：全面打通 Unity C# ScriptableObject、TypeScript / TapTap 制造（Maker MCP）与四引擎免费 E05 体检",
+        "ja": "v0.4.0 四大エンジン生態系対応：Unity C# ScriptableObject・TypeScript / TapTap Maker MCP＆4 エンジン無料 E05 監査",
+        "ko": "v0.4.0 4대 엔진 생태계 출시: Unity C# ScriptableObject, TypeScript / TapTap Maker MCP 및 4엔진 무료 E05 감사"
+      },
+      "highlights": {
+        "en": [
+          "Native Unity C# Ecosystem (zero third-party JSON deps): exports `Resources/KirinoData/kirino_database.json` (`JsonUtility` native), `Scripts/KirinoGeneratedTypes.cs` (`KirinoDatabaseSO` + `KirinoDB.Load()` fallback + ID constants), and `Editor/KirinoUnityImporter.cs` (Menu & `-executeMethod` CLI sync)",
+          "Zero-Config TypeScript & TapTap Maker Ecosystem: exports strict `kirino.types.ts` literal unions, embedded ESM `kirino.db.ts` (zero `resolveJsonModule` friction across TapTap Maker, Cocos Creator, Phaser, PixiJS & Vite), plus drop-in `KIRINO_TAPTAP_SKILL.md` AI rule-guard contract",
+          "Upgraded 2×2 Four-Engine Bridge & E05 Delivery Audit (100% Free): 1-click sync & preflight/post-build auditing across UE5, Godot 4 / Summer Engine, Unity (`Resources/`, `EditorBuildSettings`, `*_Data/`), and TypeScript/TapTap (`KIRINO_DB` consumer wiring & `<= 50 MiB` instant-game bundle budget)",
+          "Full CLI & 9-Tool MCP parity (`kirino export/sync-engine/audit-engine` with `--unity` / `--ts` / `--taptap`), plus all v0.3.1 UE 5.8 headless DataTable & Shipping E05 hardening"
+        ],
+        "zh": [
+          "全新 Unity C# 原生生态（0 第三方 JSON 插件依赖）：一键输出 `JsonUtility` 原生兼容的 `kirino_database.json`、`KirinoDatabaseSO`（`ScriptableObject`）+ `KirinoDB.Load()` 自动回退与 `Editor/KirinoUnityImporter.cs` 编辑器/CLI 无头同步器",
+          "全新 TypeScript / TapTap 制造生态：输出严格字面量联合类型 `kirino.types.ts`、零配置内嵌 ESM 运行时库 `kirino.db.ts`（免改 `tsconfig` 直连 TapTap 制造 / Cocos / Phaser / Vite）以及即插即用的 `KIRINO_TAPTAP_SKILL.md` AI 规则守护 Skill",
+          "桌面端升级 2×2 四引擎联动面板 & E05 全链路交付体检（100% 免费）：覆盖 UE5、Godot 4 / Summer Engine、Unity（`Resources/` + 场景清单 + `*_Data/`）与 TS / TapTap（业务代码 `KIRINO_DB` 接线扫描 + `<= 50 MiB` 小游戏包体预算）",
+          "CLI 与 9 工具 MCP 全线齐平（支持 `--engine unity|taptap` 与 `--unity` / `--ts` 审计），并整合 v0.3.1 全部 UE 5.8 无头导表与 Shipping 发行版优化"
+        ],
+        "ja": [
+          "Unity C# ネイティブ対応（外部 JSON 依存ゼロ）：`JsonUtility` 準拠の `kirino_database.json`、`KirinoDatabaseSO` + `KirinoDB.Load()`、Editor メニュー＆CLI 対応 `KirinoUnityImporter.cs` を自動生成",
+          "ゼロ設定 TypeScript / TapTap Maker 対応：厳格型 `kirino.types.ts`、組込み ESM `kirino.db.ts`（Cocos / Phaser / Vite 即時動作）、AI ルール契約書 `KIRINO_TAPTAP_SKILL.md` を出力",
+          "4 エンジン連携 UI（UE5 / Godot 4 & Summer / Unity / TypeScript）＆ E05 納品監査（完全無料）：Unity `*_Data/` や Web/TapTap 50 MiB 予算・ソース配線検査まで自動化",
+          "CLI・9 ツール MCP 全対応（`--unity` / `--ts` / `--taptap`）に加え、v0.3.1 の UE 5.8 ヘッドレス同期修正を統合"
+        ],
+        "ko": [
+          "Unity C# 네이티브 생태계(외부 JSON 의존성 0): `JsonUtility` 호환 `kirino_database.json`, `KirinoDatabaseSO` + `KirinoDB.Load()`, 에디터/CLI 임포터 `KirinoUnityImporter.cs` 자동 생성",
+          "제로 설정 TypeScript / TapTap Maker 생태계: 엄격 리터럴 타입 `kirino.types.ts`, 내장 ESM `kirino.db.ts`(Cocos/Phaser/Vite 즉시 호환), AI 규칙 가드 `KIRINO_TAPTAP_SKILL.md` 출력",
+          "4대 엔진 2×2 연동 패널 및 무료 E05 납품 감사: UE5, Godot 4 / Summer, Unity(`Resources/`·`*_Data/`), TypeScript/TapTap(`KIRINO_DB` 임포트 스캔 및 50 MiB 번들 예산) 일괄 점검",
+          "CLI 및 9도구 MCP 완전 대응(`--unity` / `--ts` / `--taptap`) 및 v0.3.1 UE 5.8 헤드리스 동기화 개선 통합"
+        ]
+      }
+    },
+    {
+      "version": "0.3.1",
+      "date": "2026-12-03",
+      "title": {
+        "en": "UE 5.8 Headless DataTable Sync, Flat Mechanic Syntax & Shipping E05 Hardening",
+        "zh": "v0.3.1 实战打磨补丁：UE 5.8 无头批量导表修复、扁平机制语法兼容、卡牌 Cook 守护与 Shipping E05 适配",
+        "ja": "v0.3.1 実践ハードニング：UE 5.8 ヘッドレス DataTable 同期修正、フラット構文互換＆ Shipping E05 最適化",
+        "ko": "v0.3.1 실전 안정화 패치: UE 5.8 헤드리스 DataTable 동기화 수정, 플랫 문법 호환 및 Shipping E05 고도화"
+      },
+      "highlights": {
+        "en": [
+          "UE 5.8 headless-safe `Scripts/kirino_ue5_sync.py`: uses native `unreal.DataTableFactory()` + `DataTableFunctionLibrary.fill_data_table_from_json_file()` so batch imports run cleanly in both GUI Editor and `-NullRHI` CI/Codex pipelines",
+          "Lossless `RawMechanic` compatibility: supports both canonical (`when`/`produces`) and flat (`when_events`/`produces_resources`/`produces_events`) rule keys so exported `DT_KirinoMechanics.json` stays 100% populated",
+          "Card/Deckbuilder cook safety: auto-detects `/Game/Cards` and `/Game/Fonts` in both One-Click UE5 `DirectoriesToAlwaysCook` patching and E05 runtime missing-asset log scans",
+          "Smart UE Shipping E05 log handling: cleanly distinguishes UE Shipping builds (where default engine logs are disabled) from unlaunched Development builds, plus adds the shipped `Crestfall: Oath of the d20` UE 5.8 showcase `.kpack`"
+        ],
+        "zh": [
+          "修复 `Scripts/kirino_ue5_sync.py` 在 UE 5.8 无界面模式（`-NullRHI`）下的断言问题：切换为原生 `DataTableFactory` + `fill_data_table_from_json_file`，编辑器与 AI 无头管线均稳定一键导表",
+          "增强 `mechanics/rules.toml` 语法兼容：同时支持标准写法（`when`/`produces`）与扁平写法（`when_events`/`produces_resources`/`produces_events`），导出 `DT_KirinoMechanics.json` 连招字段不再遗漏",
+          "扩展卡牌与字体资源守护：一键同步 UE5 与 E05 体检现自动识别并保护 `/Game/Cards` 与 `/Game/Fonts` 打包白名单及缺资源扫描",
+          "优化 UE Shipping 发行版 E05 日志体检：精准区分预编译 UE Shipping 默认关闭引擎日志与未试跑的 Development 构建，并附带已通关 E05 15/15 实战样板包《圣徽谷：二十面誓约》"
+        ],
+        "ja": [
+          "`Scripts/kirino_ue5_sync.py` を UE 5.8 ヘッドレス（`-NullRHI`）完全対応へ刷新：`DataTableFactory` + `fill_data_table_from_json_file` で GUI・CI 双方で安全に一括インポート",
+          "`mechanics/rules.toml` が標準構文とフラット構文（`when_events` 等）の双方を受理し、`DT_KirinoMechanics.json` のコンボ項目欠落を防止",
+          "`/Game/Cards`・`/Game/Fonts` を自動 Cook ホワイトリスト＆ E05 欠損アセット監視に追加",
+          "UE Shipping の標準ログ無効化仕様に E05 監査を最適化し、実証済み UE 5.8 事例パック『クレストフォール』を追加"
+        ],
+        "ko": [
+          "`Scripts/kirino_ue5_sync.py`를 UE 5.8 헤드리스(`-NullRHI`) 완전 호환 방식으로 개편(`DataTableFactory` + `fill_data_table_from_json_file`)",
+          "`mechanics/rules.toml` 표준·플랫 문법 모두 지원하여 `DT_KirinoMechanics.json` 콤보 필드 누락 방지",
+          "`/Game/Cards`·`/Game/Fonts` 자동 Cook 화이트리스트 및 E05 누락 에셋 로그 감지 확장",
+          "UE Shipping 기본 로그 비활성화 특성을 반영한 E05 검사 고도화 및 실전 검증 팩 `Crestfall: Oath of the d20` 추가"
+        ]
+      }
+    },
     {
       "version": "0.3.0",
       "date": "2026-12-03",
