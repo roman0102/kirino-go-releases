@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-04T13:00:00Z",
+  "updated_at": "2026-12-04T14:15:00Z",
   "featured_poster": {
     "id": "ash-chronicles-spotlight",
     "badge": {
@@ -41,15 +41,30 @@
       "author": "KirinoLoot Studio",
       "genre": "dnd-card-strategy",
       "category": "strategy",
-      "engines": ["ue5", "godot", "unity", "taptap"],
-      "tags": ["ue5", "dnd-5e", "cards", "homm", "e05-verified"],
+      "engines": [
+        "ue5",
+        "godot",
+        "unity",
+        "taptap"
+      ],
+      "tags": [
+        "ue5",
+        "dnd-5e",
+        "cards",
+        "homm",
+        "e05-verified"
+      ],
       "file_name": "crestfall-chronicles.kpack",
       "size_bytes": 10085,
       "sha256": "4347499be17c5e148021a684db701f7a117a194487e390e7429133c0e3585da1",
       "thumb": "./assets/showcase/crestfall-battle.jpg",
       "featured": true,
       "is_new": false,
-      "modules": ["01 ⇄ 02 5e Rules", "03 egglog ×6", "04 Valley FSM"],
+      "modules": [
+        "01 ⇄ 02 5e Rules",
+        "03 egglog ×6",
+        "04 Valley FSM"
+      ],
       "stats": {
         "en": "29 entities · 6 combos · 2 endings",
         "zh": "29 实体 · 6 条连招 · 2 结局",
@@ -76,15 +91,32 @@
       "author": "KirinoLoot Studio",
       "genre": "tower-defense",
       "category": "strategy",
-      "engines": ["unity", "godot", "taptap"],
-      "tags": ["tower-defense", "strategy", "unity", "godot", "taptap", "egglog"],
+      "engines": [
+        "unity",
+        "godot",
+        "taptap",
+        "roblox"
+      ],
+      "tags": [
+        "tower-defense",
+        "strategy",
+        "unity",
+        "godot",
+        "taptap",
+        "egglog",
+        "roblox"
+      ],
       "file_name": "tower-defense-bastion.kpack",
       "size_bytes": 4228,
       "sha256": "8cc422c2edf1d24dfb0ddb7188ea3d9fa1e9d10c1e2234b8ba41aaee9916800d",
       "thumb": "./assets/showcase/crestfall-valley.jpg",
       "featured": false,
       "is_new": true,
-      "modules": ["01 ⇄ 02 Towers", "03 Anti-Gold Loop", "04 Campaign"],
+      "modules": [
+        "01 ⇄ 02 Towers",
+        "03 Anti-Gold Loop",
+        "04 Campaign"
+      ],
       "stats": {
         "en": "13 entities · 3 rules · 4 sectors",
         "zh": "13 实体 · 3 条经济规则 · 4 战区",
@@ -111,15 +143,33 @@
       "author": "KirinoLoot Studio",
       "genre": "autobattler",
       "category": "strategy",
-      "engines": ["unity", "taptap", "ue5"],
-      "tags": ["autobattler", "chess", "strategy", "unity", "taptap", "ue5", "egglog"],
+      "engines": [
+        "unity",
+        "taptap",
+        "ue5",
+        "roblox"
+      ],
+      "tags": [
+        "autobattler",
+        "chess",
+        "strategy",
+        "unity",
+        "taptap",
+        "ue5",
+        "egglog",
+        "roblox"
+      ],
       "file_name": "autobattler-synergy-chess.kpack",
       "size_bytes": 3962,
       "sha256": "c67cdb584b2bfc1c497782cbe1d330b03fee9f5251d14b402248272e635c12c9",
       "thumb": "./assets/kirino-go-hero-screenshot.png",
       "featured": false,
       "is_new": true,
-      "modules": ["01 ⇄ 02 1–4 Cost", "03 Shop Guard", "04 Finals"],
+      "modules": [
+        "01 ⇄ 02 1–4 Cost",
+        "03 Shop Guard",
+        "04 Finals"
+      ],
       "stats": {
         "en": "12 entities · 4 rules · 4 rounds",
         "zh": "12 实体 · 4 条商店规则 · 4 赛段",
@@ -146,15 +196,32 @@
       "author": "KirinoLoot Studio",
       "genre": "survival-craft",
       "category": "rpg",
-      "engines": ["ue5", "unity", "godot"],
-      "tags": ["survival", "crafting", "ue5", "unity", "godot", "egglog"],
+      "engines": [
+        "ue5",
+        "unity",
+        "godot",
+        "roblox"
+      ],
+      "tags": [
+        "survival",
+        "crafting",
+        "ue5",
+        "unity",
+        "godot",
+        "egglog",
+        "roblox"
+      ],
       "file_name": "survival-craft-outpost.kpack",
       "size_bytes": 4165,
       "sha256": "addf149270cc11cbf99f8e2f317d555517acc6df2458a019c209d24686abf409",
       "thumb": "./assets/kirino-go-templates-zh.png",
       "featured": false,
       "is_new": true,
-      "modules": ["01 ⇄ 02 Recipes", "03 Anti-Dupe", "04 Tech Tree"],
+      "modules": [
+        "01 ⇄ 02 Recipes",
+        "03 Anti-Dupe",
+        "04 Tech Tree"
+      ],
       "stats": {
         "en": "13 entities · 4 recipes · 5 days",
         "zh": "13 实体 · 4 条闭环配方 · 5 科技节点",
@@ -181,15 +248,34 @@
       "author": "KirinoLoot Studio",
       "genre": "action-roguelite",
       "category": "cards",
-      "engines": ["ue5", "godot", "unity", "taptap"],
-      "tags": ["action", "roguelite", "ue5", "godot", "unity", "taptap", "egglog"],
+      "engines": [
+        "ue5",
+        "godot",
+        "unity",
+        "taptap",
+        "roblox"
+      ],
+      "tags": [
+        "action",
+        "roguelite",
+        "ue5",
+        "godot",
+        "unity",
+        "taptap",
+        "egglog",
+        "roblox"
+      ],
       "file_name": "action-roguelite-arena.kpack",
       "size_bytes": 4219,
       "sha256": "bd22924fe1dc32adcceed7fa261f80a1a9313f90967e2526cd6ebaab23c87bab",
       "thumb": "./assets/showcase/crestfall-natural20.jpg",
       "featured": false,
       "is_new": true,
-      "modules": ["01 ⇄ 02 Boons", "03 Dash Guard", "04 5-Act Run"],
+      "modules": [
+        "01 ⇄ 02 Boons",
+        "03 Dash Guard",
+        "04 5-Act Run"
+      ],
       "stats": {
         "en": "14 entities · 4 combos · 5 acts",
         "zh": "14 实体 · 4 条连携 · 5 幕 Boss",
@@ -216,15 +302,31 @@
       "author": "KirinoLoot Studio",
       "genre": "rpg",
       "category": "rpg",
-      "engines": ["ue5", "godot", "unity", "taptap"],
-      "tags": ["rpg", "skills", "items", "quests"],
+      "engines": [
+        "ue5",
+        "godot",
+        "unity",
+        "taptap",
+        "roblox"
+      ],
+      "tags": [
+        "rpg",
+        "skills",
+        "items",
+        "quests",
+        "roblox"
+      ],
       "file_name": "rpg-skills-starter.kpack",
       "size_bytes": 4011,
       "sha256": "f1cc28b35e4274d9bb74bf7e8c32e0f74ad47f2ad4b533f35899232f0380ecf8",
       "thumb": "./assets/kirino-go-skills-workbench-zh.png",
       "featured": false,
       "is_new": false,
-      "modules": ["01 ⇄ 02 Core", "03 Combos", "04 Quests"],
+      "modules": [
+        "01 ⇄ 02 Core",
+        "03 Combos",
+        "04 Quests"
+      ],
       "stats": {
         "en": "12 entities · 2 rules · 3 quests",
         "zh": "12 实体 · 2 条规则 · 3 任务",
@@ -251,15 +353,30 @@
       "author": "KirinoLoot Studio",
       "genre": "deckbuilder",
       "category": "cards",
-      "engines": ["ue5", "unity", "godot", "taptap"],
-      "tags": ["cards", "egglog", "mana-hp"],
+      "engines": [
+        "ue5",
+        "unity",
+        "godot",
+        "taptap",
+        "roblox"
+      ],
+      "tags": [
+        "cards",
+        "egglog",
+        "mana-hp",
+        "roblox"
+      ],
       "file_name": "roguelike-deck-guard.kpack",
       "size_bytes": 2906,
       "sha256": "f5b045016b1b4c7c6b41c2e89d932117e95fb90018465281b6bd296c46570134",
       "thumb": "./assets/kirino-go-mechanics.png",
       "featured": false,
       "is_new": false,
-      "modules": ["01 ⇄ 02 Cards", "03 egglog Guard", "04 Off"],
+      "modules": [
+        "01 ⇄ 02 Cards",
+        "03 egglog Guard",
+        "04 Off"
+      ],
       "stats": {
         "en": "8 entities · 4 egglog rules",
         "zh": "8 实体 · 4 条 egglog 规则",
@@ -286,15 +403,29 @@
       "author": "KirinoLoot Studio",
       "genre": "narrative",
       "category": "narrative",
-      "engines": ["godot", "taptap"],
-      "tags": ["story", "avg", "fsm", "endings", "renpy", "h5"],
+      "engines": [
+        "godot",
+        "taptap"
+      ],
+      "tags": [
+        "story",
+        "avg",
+        "fsm",
+        "endings",
+        "renpy",
+        "h5"
+      ],
       "file_name": "branching-avg-chronicle.kpack",
       "size_bytes": 2682,
       "sha256": "d9969ee9822b02a79c9b35ed541aa7eaf527d320cba854f63ce66bc9c0956473",
       "thumb": "./assets/kirino-go-story.png",
       "featured": false,
       "is_new": false,
-      "modules": ["01 ⇄ 02 Cast", "04 Story FSM", "Ren'Py · H5"],
+      "modules": [
+        "01 ⇄ 02 Cast",
+        "04 Story FSM",
+        "Ren'Py · H5"
+      ],
       "stats": {
         "en": "4 cast · 6 nodes · 2 hidden",
         "zh": "4 角色 · 6 节点 · 2 隐藏结局",
@@ -321,15 +452,28 @@
       "author": "KirinoLoot Studio",
       "genre": "otome-scenario",
       "category": "narrative",
-      "engines": ["taptap", "godot"],
-      "tags": ["otome", "romance", "affection", "renpy", "h5"],
+      "engines": [
+        "taptap",
+        "godot"
+      ],
+      "tags": [
+        "otome",
+        "romance",
+        "affection",
+        "renpy",
+        "h5"
+      ],
       "file_name": "otome-starlight-vows.kpack",
       "size_bytes": 2989,
       "sha256": "0c657e9492905b082793311971773c0da6884355e1fe3be59f703a1b843c62e2",
       "thumb": "./assets/kirino-go-start-hub-en.png",
       "featured": false,
       "is_new": false,
-      "modules": ["01 ⇄ 02 Gifts", "04 Affection E04", "Ren'Py · H5"],
+      "modules": [
+        "01 ⇄ 02 Gifts",
+        "04 Affection E04",
+        "Ren'Py · H5"
+      ],
       "stats": {
         "en": "4 gifts · 8 story nodes · 2 HE",
         "zh": "4 礼物 · 8 剧情节点 · 2 真结局",
@@ -347,6 +491,42 @@
     }
   ],
   "patch_notes": [
+    {
+      "version": "0.5.0",
+      "date": "2026-12-04",
+      "title": {
+        "en": "v0.5.0 Five-Engine Ecosystem: Native Roblox (--!strict Luau / Rojo + Built-in Studio MCP), ServerGuard Anti-Cheat & Official Roblox Agent Skill",
+        "zh": "v0.5.0 五大引擎生态里程碑：原生接入 Roblox（--!strict Luau / Rojo + Studio 内置 MCP）、服务端防作弊 Guard 与官方 Roblox Agent Skill",
+        "ja": "v0.5.0 五大エンジン生態系：Roblox（--!strict Luau / Rojo ＋ Studio 内蔵 MCP）・ServerGuard 不正防止・公式 Roblox Agent Skill 新登場",
+        "ko": "v0.5.0 5대 엔진 생태계: 네이티브 Roblox(--!strict Luau / Rojo + Studio 내장 MCP), ServerGuard 안티치트 및 공식 Roblox Agent Skill 출시"
+      },
+      "highlights": {
+        "en": [
+          "Native Roblox Pure-Luau Exporter (`--target roblox` / `--engine roblox`, 100% Free): generates `--!strict` `KirinoTypes.luau` literal ID unions, recursively `table.freeze()` immutable `KirinoDB.luau` (zero `HttpService:JSONDecode` overhead), Server-Authoritative `KirinoServerGuard.luau` (`RunService:IsServer()`), and `KIRINO_ROBLOX_SKILL.md`",
+          "Smart Rojo `default.project.json` Auto-Mount: `kirino sync-engine --engine roblox` detects both standard `rojo init` (`ReplicatedStorage.Shared`) and folder-per-service layouts, idempotently mounting `ReplicatedStorage.KirinoData` with zero path overlap",
+          "Official 3-Phase E05 Roblox Delivery Audit (`kirino audit-engine --roblox`): verifies Rojo mount, strict Luau count parity, `ServerScriptService` vs `LocalScript` anti-cheat wiring, `.rbxl`/`.rbxlx` `<= 100 MiB` upload budget, and Studio Playtest runtime logs",
+          "New Tool-Gated Official Agent Skill `kirino-roblox-workflow.zip` (dual MCP workflow pairing Kirino Go 9-tool MCP + Roblox Studio Built-in MCP) + `Roblox` filter across 6 verified starter `.kpack` templates"
+        ],
+        "zh": [
+          "全新原生 Roblox 纯 Luau 生态（`--target roblox` / `--engine roblox`，100% 免费）：一键导出 `--!strict` `KirinoTypes.luau` 强类型字面量联合、递归 `table.freeze()` 不可变 `KirinoDB.luau`（零 `HttpService:JSONDecode` 开销）、服务端权威防作弊 `KirinoServerGuard.luau`（强制 `RunService:IsServer()`）与 `KIRINO_ROBLOX_SKILL.md`",
+          "智能 Rojo `default.project.json` 自动挂载：`kirino sync-engine --engine roblox` 自动识别标准 `rojo init` 与按服务分目录两种工程布局，幂等挂载 `ReplicatedStorage.KirinoData` 且绝不产生路径重叠冲突",
+          "三阶段官方 E05 Roblox 交付体检（`kirino audit-engine --roblox`）：覆盖 Rojo 挂载校验、严格 Luau 条目计数对齐、`ServerScriptService` 服务端权威 vs 客户端防作弊扫描、`.rbxl`/`.rbxlx` `<= 100 MiB` 上传预算及 Studio Playtest 运行日志查错",
+          "同步发布工具硬门禁官方 `kirino-roblox-workflow.zip` Agent Skill（双 MCP 协同：Kirino Go 9 工具 MCP + Roblox Studio 官方内置 MCP），官网模板中心新增 `Roblox` 筛选覆盖 6 套高匹配度免费模板"
+        ],
+        "ja": [
+          "Roblox ネイティブ純 Luau 出力（`--target roblox` / `--engine roblox`・完全無料）：`--!strict` 型定義 `KirinoTypes.luau`、再帰 `table.freeze()` 凍結済み `KirinoDB.luau`（`JSONDecode` 不要）、サーバー権威 `KirinoServerGuard.luau`（`RunService:IsServer()`）＆ `KIRINO_ROBLOX_SKILL.md` を自動生成",
+          "Rojo `default.project.json` 自動マウント：標準 `rojo init` 構成とサービス別ディレクトリ構成の双方を自動判定し、パス重複なしで `ReplicatedStorage.KirinoData` を冪等マウント",
+          "3 段階公式 E05 Roblox 納品監査（`--roblox`）：Rojo 設定・Luau 厳格件数一致・`ServerScriptService` 対クライアント不正対策スキャン・`.rbxl` `<= 100 MiB` 容量予算・Studio Playtest ログ検査を自動化",
+          "ツール必須ゲート付き公式 `kirino-roblox-workflow.zip` Agent Skill（Kirino Go 9 ツール MCP ＋ Roblox Studio 内蔵 MCP 併用）＆ 6 種の公式パックに `Roblox` フィルターを追加"
+        ],
+        "ko": [
+          "네이티브 Roblox 순수 Luau 내보내기(`--target roblox` / `--engine roblox`, 100% 무료): `--!strict` `KirinoTypes.luau`, 재귀 `table.freeze()` 불변 `KirinoDB.luau`(JSONDecode 오버헤드 0), 서버 권위 `KirinoServerGuard.luau`(`RunService:IsServer()`) 및 `KIRINO_ROBLOX_SKILL.md` 자동 생성",
+          "스마트 Rojo `default.project.json` 자동 마운트: 표준 `rojo init`과 서비스별 디렉터리 구조를 모두 자동 판별해 경로 충돌 없이 `ReplicatedStorage.KirinoData`를 멱등 마운트",
+          "3단계 공식 E05 Roblox 납품 감사(`--roblox`): Rojo 마운트·엄격 Luau 항목 수 일치·`ServerScriptService` vs 클라이언트 안티치트 배선·`.rbxl` `<= 100 MiB` 업로드 예산·Studio Playtest 런타임 로그 일괄 검증",
+          "도구 필수 게이트 공식 `kirino-roblox-workflow.zip` Agent Skill(Kirino Go 9도구 MCP + Roblox Studio 내장 MCP 듀얼 워크플로) 출시 및 6종 공식 템플릿에 `Roblox` 필터 추가"
+        ]
+      }
+    },
     {
       "version": "0.4.1",
       "date": "2026-12-04",
