@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-04T07:05:00Z",
+  "updated_at": "2026-12-04T13:00:00Z",
   "featured_poster": {
     "id": "ash-chronicles-spotlight",
     "badge": {
@@ -31,23 +31,178 @@
   },
   "community_packs": [
     {
-      "id": "otome-starlight-vows",
+      "id": "crestfall-oath-d20",
       "title": {
-        "en": "Starlight Vows · Otome & Scenario Starter",
-        "zh": "星海誓约 · 乙女多男主情景样板包",
-        "ja": "星海の誓い · 乙女・恋愛シナリオスターター",
-        "ko": "별빛의 서약 · 오토메 시나리오 스타터"
+        "en": "Crestfall: Oath of the d20 · UE 5.8 D&D 5e Card Strategy",
+        "zh": "圣徽谷：二十面誓约 · UE 5.8 战棋卡牌实战包",
+        "ja": "クレストフォール：二十面の誓約 · UE 5.8 カード戦略",
+        "ko": "크레스트폴: 20면체의 서약 · UE 5.8 카드 전략"
       },
       "author": "KirinoLoot Studio",
-      "genre": "otome-scenario",
-      "tags": ["otome", "romance", "affection", "renpy", "h5"],
-      "summary": {
-        "en": "3 cast characters, 4 balanced gifts, numeric affection proofs (E04), dialogue lines & 1-click Ren'Py / playable H5 export (CC0-1.0, free).",
-        "zh": "含 3 位角色、4 件礼物预算表、数值好感可达性证明（E04）与双男主隐藏真结局，支持一键导出 Ren'Py 与双击即玩的离线 H5 试玩页。",
-        "ja": "3 攻略キャラ・4 ギフト表・数値好感度到達検証（E04）・2 隠しエンド収録。Ren'Py ＆ H5 試遊出力対応（無料）。",
-        "ko": "공략 캐릭터 3명, 선물 4종, 수치 호감도 증명(E04), 히든 엔딩 2종 수록. Ren'Py 및 H5 플레이테스트 무료 출력 지원."
+      "genre": "dnd-card-strategy",
+      "category": "strategy",
+      "engines": ["ue5", "godot", "unity", "taptap"],
+      "tags": ["ue5", "dnd-5e", "cards", "homm", "e05-verified"],
+      "file_name": "crestfall-chronicles.kpack",
+      "size_bytes": 10085,
+      "sha256": "4347499be17c5e148021a684db701f7a117a194487e390e7429133c0e3585da1",
+      "thumb": "./assets/showcase/crestfall-battle.jpg",
+      "featured": true,
+      "is_new": false,
+      "modules": ["01 ⇄ 02 5e Rules", "03 egglog ×6", "04 Valley FSM"],
+      "stats": {
+        "en": "29 entities · 6 combos · 2 endings",
+        "zh": "29 实体 · 6 条连招 · 2 结局",
+        "ja": "29 項目 · 6 コンボ · 2 エンド",
+        "ko": "29 항목 · 6 콤보 · 2 엔딩"
       },
-      "kpack_url": "https://raw.githubusercontent.com/roman0102/kirino-go-releases/main/packs/otome-starlight-vows.kpack",
+      "summary": {
+        "en": "Shipped UE 5.8 Win64 Shipping showcase (E05 15/15 PASS): 11 heroes/units/bosses, 8 artifacts, 10 D&D 5e spell cards, 6 verified combos & 2 reachable valley endings.",
+        "zh": "完整打通 UE 5.8 Win64 Shipping 发行版（官方 E05 15/15 PASS）的实战样板：11 位英雄/兵种/Boss、8 件宝物、10 张 D&D 5e 法术卡、6 条连招与双结局沙盘。",
+        "ja": "UE 5.8 Win64 Shipping 納品実証済み（公式 E05 15/15 PASS）：11 ユニット・8 宝物・10 D&D 5e 魔法カード・6 コンボ＆ 2 エンド収録。",
+        "ko": "UE 5.8 Win64 Shipping 출시 실증 완료(공식 E05 15/15 PASS): 11 유닛·8 보물·10 D&D 5e 주문 카드·6 콤보 및 2 엔딩 수록."
+      },
+      "kpack_url": "https://raw.githubusercontent.com/roman0102/kirino-go-releases/main/packs/crestfall-chronicles.kpack",
+      "detail_url": "https://kirinoloot.com/go#showcase"
+    },
+    {
+      "id": "tower-defense-bastion",
+      "title": {
+        "en": "Tower Defense Bastion · Turret & Wave Economy",
+        "zh": "塔防堡垒 · 防御塔与波次经济平衡包",
+        "ja": "タワーディフェンス要塞 · 砲塔＆ウェーブ経済",
+        "ko": "타워 디펜스 요새 · 포탑 & 웨이브 경제 팩"
+      },
+      "author": "KirinoLoot Studio",
+      "genre": "tower-defense",
+      "category": "strategy",
+      "engines": ["unity", "godot", "taptap"],
+      "tags": ["tower-defense", "strategy", "unity", "godot", "taptap", "egglog"],
+      "file_name": "tower-defense-bastion.kpack",
+      "size_bytes": 4228,
+      "sha256": "8cc422c2edf1d24dfb0ddb7188ea3d9fa1e9d10c1e2234b8ba41aaee9916800d",
+      "thumb": "./assets/showcase/crestfall-valley.jpg",
+      "featured": false,
+      "is_new": true,
+      "modules": ["01 ⇄ 02 Towers", "03 Anti-Gold Loop", "04 Campaign"],
+      "stats": {
+        "en": "13 entities · 3 rules · 4 sectors",
+        "zh": "13 实体 · 3 条经济规则 · 4 战区",
+        "ja": "13 項目 · 3 経済規則 · 4 ステージ",
+        "ko": "13 항목 · 3 경제 규칙 · 4 구역"
+      },
+      "summary": {
+        "en": "6 elemental turrets, 4 enemy wave archetypes, 3 upgrades, armor counter matrix (E02), infinite sell-rebuy gold guard (E03) & hidden Endless Overdrive unlock (E04).",
+        "zh": "含 6 座元素防御塔、4 类波次敌人、3 项基地升级、护甲克制矩阵（E02）、防拆塔刷金永动机（E03）与隐藏无尽模式解锁（E04）。",
+        "ja": "属性砲塔 6 種・敵ウェーブ 4 種・強化 3 種・装甲相性（E02）・売却買戻し無限金策防止（E03）・隠しエンドレス解放（E04）を収録。",
+        "ko": "속성 포탑 6종·적 웨이브 4종·업그레이드 3종·장갑 상성(E02)·매각 재구매 무한 골드 방지(E03)·히든 무한 모드 해금(E04) 수록."
+      },
+      "kpack_url": "https://raw.githubusercontent.com/roman0102/kirino-go-releases/main/packs/tower-defense-bastion.kpack",
+      "detail_url": "https://kirinoloot.com/go#packs"
+    },
+    {
+      "id": "autobattler-synergy-chess",
+      "title": {
+        "en": "Auto-Battler Synergy Chess · Unit & Trait Matrix",
+        "zh": "羁绊自走棋 · 棋子费率与商店经济包",
+        "ja": "オートバトラー · 駒コスト＆シナジー経済",
+        "ko": "오토배틀러 시너지 체스 · 기물 & 상점 경제 팩"
+      },
+      "author": "KirinoLoot Studio",
+      "genre": "autobattler",
+      "category": "strategy",
+      "engines": ["unity", "taptap", "ue5"],
+      "tags": ["autobattler", "chess", "strategy", "unity", "taptap", "ue5", "egglog"],
+      "file_name": "autobattler-synergy-chess.kpack",
+      "size_bytes": 3962,
+      "sha256": "c67cdb584b2bfc1c497782cbe1d330b03fee9f5251d14b402248272e635c12c9",
+      "thumb": "./assets/kirino-go-hero-screenshot.png",
+      "featured": false,
+      "is_new": true,
+      "modules": ["01 ⇄ 02 1–4 Cost", "03 Shop Guard", "04 Finals"],
+      "stats": {
+        "en": "12 entities · 4 rules · 4 rounds",
+        "zh": "12 实体 · 4 条商店规则 · 4 赛段",
+        "ja": "12 項目 · 4 ショップ規則 · 4 戦",
+        "ko": "12 항목 · 4 상점 규칙 · 4 라운드"
+      },
+      "summary": {
+        "en": "8 chess units across 1–4 cost tiers, 4 craftable items, 5-trait counter matrix (E02), shop reroll infinite-gold guard (E03) & Champion Crown finale (E04).",
+        "zh": "含 1–4 费 8 枚棋子、4 件合成装备、5 羁绊相克矩阵（E02）、防刷新商店刷金币永动机（E03）与隐藏冠军赛段（E04）。",
+        "ja": "1〜4 コスト駒 8 体・合成装備 4 種・5 特性相性（E02）・リロール無限金策防止（E03）・隠し決勝ルート（E04）を検証済み収録。",
+        "ko": "1~4코스트 기물 8종·조합 장비 4종·5시너지 상성(E02)·상점 리롤 무한 골드 방지(E03)·히든 결승전(E04) 검증 수록."
+      },
+      "kpack_url": "https://raw.githubusercontent.com/roman0102/kirino-go-releases/main/packs/autobattler-synergy-chess.kpack",
+      "detail_url": "https://kirinoloot.com/go#packs"
+    },
+    {
+      "id": "survival-craft-outpost",
+      "title": {
+        "en": "Survival Craft Outpost · Recipe & Tech-Tree Guard",
+        "zh": "生存建造前哨 · 合成配方防刷资源包",
+        "ja": "サバイバル拠点クラフト · 配合ループ＆技術ツリー",
+        "ko": "서바이벌 크래프트 전초기지 · 레시피 & 테크트리 팩"
+      },
+      "author": "KirinoLoot Studio",
+      "genre": "survival-craft",
+      "category": "rpg",
+      "engines": ["ue5", "unity", "godot"],
+      "tags": ["survival", "crafting", "ue5", "unity", "godot", "egglog"],
+      "file_name": "survival-craft-outpost.kpack",
+      "size_bytes": 4165,
+      "sha256": "addf149270cc11cbf99f8e2f317d555517acc6df2458a019c209d24686abf409",
+      "thumb": "./assets/kirino-go-templates-zh.png",
+      "featured": false,
+      "is_new": true,
+      "modules": ["01 ⇄ 02 Recipes", "03 Anti-Dupe", "04 Tech Tree"],
+      "stats": {
+        "en": "13 entities · 4 recipes · 5 days",
+        "zh": "13 实体 · 4 条闭环配方 · 5 科技节点",
+        "ja": "13 項目 · 4 配合規則 · 5 段階",
+        "ko": "13 항목 · 4 제작 규칙 · 5 마일스톤"
+      },
+      "summary": {
+        "en": "6 craftable blueprints, 4 colony materials, 3 biome hazards, tech-tier ceiling (E01), anti-duplication craft/salvage loop prover (E03) & Orbital Evacuation ending (E04).",
+        "zh": "含 6 张建造蓝图、4 种基础/精炼材料、3 种环境灾害、科技阶梯预算（E01）、合成拆解防无限刷合金校验（E03）与轨道撤离结局（E04）。",
+        "ja": "設計図 6 種・素材 4 種・環境災害 3 種・技術帯上限（E01）・分解再合成の無限増殖防止（E03）・軌道脱出エンド（E04）を収録。",
+        "ko": "설계도 6종·재료 4종·환경 재해 3종·테크 등급 상한(E01)·제작-분해 무한 복사 방지(E03)·궤도 탈출 엔딩(E04) 수록."
+      },
+      "kpack_url": "https://raw.githubusercontent.com/roman0102/kirino-go-releases/main/packs/survival-craft-outpost.kpack",
+      "detail_url": "https://kirinoloot.com/go#packs"
+    },
+    {
+      "id": "action-roguelite-arena",
+      "title": {
+        "en": "Action Roguelite Arena · Build & Boon Synergy",
+        "zh": "动作肉鸽竞技场 · 武器与词条构筑包",
+        "ja": "アクションローグライト · 武器＆祝福ビルド",
+        "ko": "액션 로그라이트 아레나 · 무기 & 축복 빌드 팩"
+      },
+      "author": "KirinoLoot Studio",
+      "genre": "action-roguelite",
+      "category": "cards",
+      "engines": ["ue5", "godot", "unity", "taptap"],
+      "tags": ["action", "roguelite", "ue5", "godot", "unity", "taptap", "egglog"],
+      "file_name": "action-roguelite-arena.kpack",
+      "size_bytes": 4219,
+      "sha256": "bd22924fe1dc32adcceed7fa261f80a1a9313f90967e2526cd6ebaab23c87bab",
+      "thumb": "./assets/showcase/crestfall-natural20.jpg",
+      "featured": false,
+      "is_new": true,
+      "modules": ["01 ⇄ 02 Boons", "03 Dash Guard", "04 5-Act Run"],
+      "stats": {
+        "en": "14 entities · 4 combos · 5 acts",
+        "zh": "14 实体 · 4 条连携 · 5 幕 Boss",
+        "ja": "14 項目 · 4 連携 · 5 幕構成",
+        "ko": "14 항목 · 4 시너지 · 5막 보스"
+      },
+      "summary": {
+        "en": "5 weapons, 6 elemental boons, 3 arena bosses, elemental resonance matrix (E02), anti-infinite dash/mana loop prover (E03) & True Eclipse Boss hidden run (E04).",
+        "zh": "含 5 把武器、6 项元素祝福词条、3 位关底 Boss、元素共鸣克制（E02）、防无限冲刺回蓝永动机（E03）与隐藏真蚀 Boss 结局（E04）。",
+        "ja": "武器 5 種・属性祝福 6 種・ボス 3 体・属性共鳴（E02）・無限ダッシュ／マナ循環防止（E03）・真エクリプス隠しボス（E04）収録。",
+        "ko": "무기 5종·속성 축복 6종·보스 3종·속성 공명(E02)·무한 대시/마나 루프 방지(E03)·히든 진 보스 루트(E04) 수록."
+      },
+      "kpack_url": "https://raw.githubusercontent.com/roman0102/kirino-go-releases/main/packs/action-roguelite-arena.kpack",
       "detail_url": "https://kirinoloot.com/go#packs"
     },
     {
@@ -60,10 +215,25 @@
       },
       "author": "KirinoLoot Studio",
       "genre": "rpg",
+      "category": "rpg",
+      "engines": ["ue5", "godot", "unity", "taptap"],
       "tags": ["rpg", "skills", "items", "quests"],
+      "file_name": "rpg-skills-starter.kpack",
+      "size_bytes": 4011,
+      "sha256": "f1cc28b35e4274d9bb74bf7e8c32e0f74ad47f2ad4b533f35899232f0380ecf8",
+      "thumb": "./assets/kirino-go-skills-workbench-zh.png",
+      "featured": false,
+      "is_new": false,
+      "modules": ["01 ⇄ 02 Core", "03 Combos", "04 Quests"],
+      "stats": {
+        "en": "12 entities · 2 rules · 3 quests",
+        "zh": "12 实体 · 2 条规则 · 3 任务",
+        "ja": "12 項目 · 2 規則 · 3 クエスト",
+        "ko": "항목 12 · 규칙 2 · 퀘스트 3"
+      },
       "summary": {
-        "en": "5 editable skills, 4 weapons, 3 heroes, 2 combo rules & 3 quests — verified 0 errors (CC0-1.0, Free Demo ready).",
-        "zh": "含火球术等 5 个可直改技能、4 件武器、3 位英雄、2 条连招与 3 个任务节点，实测 0 错误，免费版可直接导入。",
+        "en": "5 editable skills, 4 weapons, 3 heroes, 2 combo rules & 3 quests — verified 0 errors (CC0-1.0, Free Demo ready). Raise Fireball to 260 to trigger E01 live.",
+        "zh": "含火球术等 5 个可直改技能、4 件武器、3 位英雄、2 条连招与 3 个任务节点，实测 0 错误，把火球术调到 260 立刻触发 E01 标红。",
         "ja": "5 スキル・4 武器・3 ヒーロー・2 コンボ規則・3 クエスト収録。検証エラー 0 件（無料版対応）。",
         "ko": "편집 가능한 스킬 5종, 무기 4종, 영웅 3명, 콤보 2개, 퀘스트 3개 포함. 오류 0건 검증 (무료 데모 지원)."
       },
@@ -80,10 +250,25 @@
       },
       "author": "KirinoLoot Studio",
       "genre": "deckbuilder",
+      "category": "cards",
+      "engines": ["ue5", "unity", "godot", "taptap"],
       "tags": ["cards", "egglog", "mana-hp"],
+      "file_name": "roguelike-deck-guard.kpack",
+      "size_bytes": 2906,
+      "sha256": "f5b045016b1b4c7c6b41c2e89d932117e95fb90018465281b6bd296c46570134",
+      "thumb": "./assets/kirino-go-mechanics.png",
+      "featured": false,
+      "is_new": false,
+      "modules": ["01 ⇄ 02 Cards", "03 egglog Guard", "04 Off"],
+      "stats": {
+        "en": "8 entities · 4 egglog rules",
+        "zh": "8 实体 · 4 条 egglog 规则",
+        "ja": "8 項目 · 4 egglog 規則",
+        "ko": "항목 8 · egglog 규칙 4개"
+      },
       "summary": {
-        "en": "6 cards, 2 classes & 4 egglog-verified card/relic rules ready to catch infinite mana & draw combos.",
-        "zh": "含 6 张卡牌、2 个职业与 4 条直连 egglog 的卡牌/遗物规则，专门用于拦截跨牌无限资源永动机。",
+        "en": "6 cards, 2 classes & 4 egglog-verified card/relic rules ready to catch infinite mana & draw combos. Bump siphon mana to 2 to watch E03 fire.",
+        "zh": "含 6 张卡牌、2 个职业与 4 条直连 egglog 的卡牌/遗物规则，把虹吸护符产蓝改成 2 立刻看 E03 抓出无限永动机。",
         "ja": "6 カード・2 クラス・egglog 検証済み 4 連連鎖ルールを収録。無限マナ・ドローを事前検知。",
         "ko": "카드 6장, 클래스 2종 및 egglog 검증 완료 카드·유물 규칙 4개 수록. 무한 콤보를 사전 차단합니다."
       },
@@ -100,10 +285,25 @@
       },
       "author": "KirinoLoot Studio",
       "genre": "narrative",
-      "tags": ["story", "avg", "fsm", "endings"],
+      "category": "narrative",
+      "engines": ["godot", "taptap"],
+      "tags": ["story", "avg", "fsm", "endings", "renpy", "h5"],
+      "file_name": "branching-avg-chronicle.kpack",
+      "size_bytes": 2682,
+      "sha256": "d9969ee9822b02a79c9b35ed541aa7eaf527d320cba854f63ce66bc9c0956473",
+      "thumb": "./assets/kirino-go-story.png",
+      "featured": false,
+      "is_new": false,
+      "modules": ["01 ⇄ 02 Cast", "04 Story FSM", "Ren'Py · H5"],
+      "stats": {
+        "en": "4 cast · 6 nodes · 2 hidden",
+        "zh": "4 角色 · 6 节点 · 2 隐藏结局",
+        "ja": "4 キャラ · 6 ノード · 隠し 2 種",
+        "ko": "인물 4 · 노드 6 · 히든 2종"
+      },
       "summary": {
-        "en": "4 cast characters, 6 mystery chapters & 2 bounded-BFS verified hidden endings (13 world states).",
-        "zh": "含 4 位角色、6 个悬疑章节与 2 个已验证可达的隐藏结局（13 个世界状态），一键体验 E04 防死锁回放。",
+        "en": "4 cast characters, 6 mystery chapters & 2 bounded-BFS verified hidden endings (13 world states). Mark archivist dead to see E04 deadlock replay.",
+        "zh": "含 4 位角色、6 个悬疑章节与 2 个已验证可达的隐藏结局（13 个 BFS 状态），一键体验 E04 防死锁逐步回放。",
         "ja": "4 キャラ・6 チャプター・有界 BFS で到達確認済みの隠しエンド 2 種（13 状態）を収録。",
         "ko": "캐릭터 4명, 챕터 6개 및 유계 BFS로 도달성이 검증된 히든 엔딩 2종(13개 상태) 수록."
       },
@@ -111,27 +311,78 @@
       "detail_url": "https://kirinoloot.com/go#packs"
     },
     {
-      "id": "crestfall-oath-d20",
+      "id": "otome-starlight-vows",
       "title": {
-        "en": "Crestfall: Oath of the d20 · UE 5.8 D&D 5e Card Strategy Pack",
-        "zh": "圣徽谷：二十面誓约 · UE 5.8 战棋卡牌实战样板包",
-        "ja": "クレストフォール：二十面の誓約 · UE 5.8 D&D 5e カード戦略パック",
-        "ko": "크레스트폴: 20면체의 서약 · UE 5.8 D&D 5e 카드 전략 팩"
+        "en": "Starlight Vows · Otome & Scenario Starter",
+        "zh": "星海誓约 · 乙女多男主情景样板包",
+        "ja": "星海の誓い · 乙女・恋愛シナリオスターター",
+        "ko": "별빛의 서약 · 오토메 시나리오 스타터"
       },
       "author": "KirinoLoot Studio",
-      "genre": "dnd-card-strategy",
-      "tags": ["ue5", "dnd-5e", "cards", "homm", "e05-verified"],
-      "summary": {
-        "en": "Shipped UE 5.8 Win64 Shipping showcase (E05 15/15 PASS): 11 heroes/units/bosses, 8 artifacts, 10 D&D 5e spell cards, 6 verified combos & 2 reachable valley endings.",
-        "zh": "完整打通 UE 5.8 Win64 Shipping 发行版（官方 E05 15/15 PASS）的实战样板：11 位英雄/兵种/Boss、8 件宝物、10 张 D&D 5e 法术卡、6 条连招与双结局沙盘。",
-        "ja": "UE 5.8 Win64 Shipping 納品実証済み（公式 E05 15/15 PASS）：11 ユニット・8 宝物・10 D&D 5e 魔法カード・6 コンボ＆ 2 エンド収録。",
-        "ko": "UE 5.8 Win64 Shipping 출시 실증 완료(공식 E05 15/15 PASS): 11 유닛·8 보물·10 D&D 5e 주문 카드·6 콤보 및 2 엔딩 수록."
+      "genre": "otome-scenario",
+      "category": "narrative",
+      "engines": ["taptap", "godot"],
+      "tags": ["otome", "romance", "affection", "renpy", "h5"],
+      "file_name": "otome-starlight-vows.kpack",
+      "size_bytes": 2989,
+      "sha256": "0c657e9492905b082793311971773c0da6884355e1fe3be59f703a1b843c62e2",
+      "thumb": "./assets/kirino-go-start-hub-en.png",
+      "featured": false,
+      "is_new": false,
+      "modules": ["01 ⇄ 02 Gifts", "04 Affection E04", "Ren'Py · H5"],
+      "stats": {
+        "en": "4 gifts · 8 story nodes · 2 HE",
+        "zh": "4 礼物 · 8 剧情节点 · 2 真结局",
+        "ja": "4 ギフト · 8 ノード · 真エンド 2 種",
+        "ko": "선물 4 · 노드 8 · 진엔딩 2종"
       },
-      "kpack_url": "https://raw.githubusercontent.com/roman0102/kirino-go-releases/main/packs/crestfall-chronicles.kpack",
-      "detail_url": "https://kirinoloot.com/go#showcase"
+      "summary": {
+        "en": "3 cast characters, 4 balanced gifts, numeric affection proofs (E04), dialogue lines & 1-click Ren'Py / playable H5 export (CC0-1.0, free).",
+        "zh": "含 3 位角色、4 件礼物预算表、数值好感可达性证明（E04）与双男主隐藏真结局，支持一键导出 Ren'Py 与双击即玩的离线 H5 试玩页。",
+        "ja": "3 攻略キャラ・4 ギフト表・数値好感度到達検証（E04）・2 隠しエンド収録。Ren'Py ＆ H5 試遊出力対応（無料）。",
+        "ko": "공략 캐릭터 3명, 선물 4종, 수치 호감도 증명(E04), 히든 엔딩 2종 수록. Ren'Py 및 H5 플레이테스트 무료 출력 지원."
+      },
+      "kpack_url": "https://raw.githubusercontent.com/roman0102/kirino-go-releases/main/packs/otome-starlight-vows.kpack",
+      "detail_url": "https://kirinoloot.com/go#packs"
     }
   ],
   "patch_notes": [
+    {
+      "version": "0.4.1",
+      "date": "2026-12-04",
+      "title": {
+        "en": "v0.4.1 Official Template Hub, 1-Click kirino:// Deep-Link Import, .kpack Double-Click & 4 New Genre Packs",
+        "zh": "v0.4.1 官方模板市场上线：支持官网 kirino:// 一键唤起导入、.kpack 双击打开与 4 套全新高频品类模板",
+        "ja": "v0.4.1 公式テンプレートハブ刷新：Web からの kirino:// ワンクリック起動取込、.kpack ダブルクリック関連付け＆ 4 種の新ジャンルパック",
+        "ko": "v0.4.1 공식 템플릿 허브 출시: 웹사이트 kirino:// 원클릭 불러오기, .kpack 더블클릭 연결 및 신규 장르 템플릿 4종 추가"
+      },
+      "highlights": {
+        "en": [
+          "1-Click Web-to-Desktop Import (`kirino://import?pack=<id>`): click 'Open in Kirino Go' on kirinoloot.com/go to wake your local Kirino Go instance, verify SHA-256 against trusted official catalog entries, preview metadata & unpack straight into your workspace",
+          "OS-Level `.kpack` File Association & Single-Instance Handoff: double-clicking any `.kpack` template file on Windows, macOS, or Linux focuses your running Kirino Go window and opens the verified Import Confirmation modal",
+          "4 Brand-New Free CC0 Official Templates (now 9 total): Tower Defense Bastion, Auto-Battler Synergy Chess, Survival Craft Outpost, and Action Roguelite Arena — all verified 0 errors across E01–E04 and under the Free Demo limit",
+          "Ships alongside the tool-gated `kirino-ue5-workflow` official Agent Skill (Claude Code / Codex CLI / Cursor / Antigravity) downloadable straight from the website and GitHub Releases"
+        ],
+        "zh": [
+          "官网一键唤起本地导入（`kirino://import?pack=<id>`）：在官网模板中心点击「一键导入 Kirino Go」即可自动拉起本地客户端，按白名单源校验 SHA-256，在确认弹窗核对作者/模板信息后 1 秒解压打开",
+          "系统级 `.kpack` 双击关联与单实例接管：在 Windows / macOS / Linux 双击任意 `.kpack` 模板文件可直接唤起并聚焦 Kirino Go 弹出安全导入确认框",
+          "官方免费模板库扩充至 9 套（新增 4 套高频品类，全部 CC0-1.0 且免费版即开即用）：塔防堡垒、羁绊自走棋、生存建造前哨、动作肉鸽竞技场，全员 E01–E04 严格零报错",
+          "同步上线工具硬门禁官方 UE5 Agent Skill（`kirino-ue5-workflow`），官网与 GitHub 均支持一键下载"
+        ],
+        "ja": [
+          "Web からワンクリック起動取込（`kirino://import?pack=<id>`）：公式サイトのテンプレートハブからローカル Kirino Go を呼び出し、公式ホワイトリスト＆ SHA-256 検証付き確認モーダルで即展開",
+          "OS レベルの `.kpack` ファイル関連付け＆単一インスタンス制御：Windows / macOS / Linux で `.kpack` をダブルクリックするだけで Kirino Go が起動・前面表示して安全に取込可能",
+          "無料 CC0 公式テンプレートを 9 種へ拡充（タワーディフェンス・オートバトラー・サバイバルクラフト・アクションローグライトの 4 種を新収録、全件 E01–E04 エラー 0）",
+          "ツール必須ゲート付き公式 UE5 Agent Skill（`kirino-ue5-workflow`）を公式サイト・GitHub で公開"
+        ],
+        "ko": [
+          "웹→데스크톱 원클릭 불러오기(`kirino://import?pack=<id>`): 공식 웹사이트 템플릿 허브에서 클릭 한 번으로 로컬 Kirino Go를 깨워 SHA-256 검증 확인 모달을 거쳐 즉시 프로젝트 생성",
+          "OS 수준 `.kpack` 파일 연결 및 단일 인스턴스 지원: Windows/macOS/Linux에서 `.kpack` 더블클릭만으로 Kirino Go가 포커스되며 안전 가져오기 창 표시",
+          "무료 CC0 공식 템플릿 9종으로 확장(타워 디펜스, 오토배틀러 시너지 체스, 서바이벌 크래프트, 액션 로그라이트 4종 신규 추가 — 모두 E01–E04 오류 0건)",
+          "도구 필수 게이트 적용 공식 UE5 Agent Skill(`kirino-ue5-workflow`) 웹 및 GitHub 동시 배포"
+        ]
+      }
+    },
     {
       "version": "0.4.0",
       "date": "2026-12-04",
