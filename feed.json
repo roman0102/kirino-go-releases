@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-04T14:15:00Z",
+  "updated_at": "2026-12-09T11:10:00Z",
   "featured_poster": {
     "id": "ash-chronicles-spotlight",
     "badge": {
@@ -30,6 +30,60 @@
     "action_kind": "showcase"
   },
   "community_packs": [
+    {
+      "id": "nullsector-hd2d-roguelite",
+      "title": {
+        "en": "NULLSECTOR · 2.5D Action Roguelite (Playable Web Demo)",
+        "zh": "零号扇区 · 2.5D 双摇杆动作肉鸽实战包（可在线试玩）",
+        "ja": "NULLSECTOR · 2.5D アクションローグライト（ブラウザ試遊可）",
+        "ko": "NULLSECTOR · 2.5D 액션 로그라이트 실전 팩 (웹 플레이 가능)"
+      },
+      "author": "KirinoLoot Studio",
+      "genre": "action-roguelite",
+      "category": "cards",
+      "engines": [
+        "taptap",
+        "godot",
+        "unity",
+        "ue5"
+      ],
+      "tags": [
+        "threejs",
+        "typescript",
+        "taptap",
+        "roguelite",
+        "hd2d",
+        "e05-verified",
+        "e06-studio"
+      ],
+      "file_name": "nullsector.kpack",
+      "size_bytes": 9784,
+      "sha256": "517a64a11f88901113d65e6e498124a9ba50ae318848a444a70f47c0c196c4c8",
+      "thumb": "./assets/showcase/nullsector-b1-combat.jpg",
+      "featured": true,
+      "is_new": true,
+      "badge": "LIVE 2.5D · E06",
+      "play_url": "https://roman0102.github.io/nullsector/",
+      "modules": [
+        "01 ⇄ 02 43 Entities",
+        "03 egglog ×5",
+        "04 B1–B4 FSM"
+      ],
+      "stats": {
+        "en": "43 entities · 5 rules · 7 nodes",
+        "zh": "43 实体 · 5 条经济规则 · 7 剧情节点",
+        "ja": "43 項目 · 5 経済規則 · 7 ノード",
+        "ko": "43 항목 · 5 경제 규칙 · 7 노드"
+      },
+      "summary": {
+        "en": "Live playable Three.js + TypeScript 2.5D action roguelite (E05 11/11 PASS): 40-frame chibi hero Seinorin, 6 weapons, 3 skills, 6 implants, 4 meta upgrades, 8 enemies, 3 bosses & 4 sectors (B1–B4).",
+        "zh": "完整可在线试玩的 Three.js + TypeScript 2.5D 双摇杆动作肉鸽（官方 E05 11/11 PASS）：40 帧 Q 版主角清野凛、6 把武器、3 技能、6 芯片、4 项局外强化、8 类敌人、3 大首领与 B1–B4 四大地下扇区。",
+        "ja": "ブラウザで即遊べる Three.js + TypeScript 2.5D アクションローグライト（E05 11/11 PASS）：40 フレームSD主人公・武器 6 種・スキル 3 種・インプラント 6 種・敵 8 種・ボス 3 体・B1〜B4 収録。",
+        "ko": "브라우저에서 바로 플레이하는 Three.js + TypeScript 2.5D 액션 로그라이트(E05 11/11 PASS): 40프레임 SD 주인공·무기 6종·스킬 3종·임플란트 6종·적 8종·보스 3종·B1~B4 수록."
+      },
+      "kpack_url": "https://raw.githubusercontent.com/roman0102/kirino-go-releases/main/packs/nullsector.kpack",
+      "detail_url": "https://kirinoloot.com/go#showcase-nullsector"
+    },
     {
       "id": "crestfall-oath-d20",
       "title": {
@@ -491,6 +545,42 @@
     }
   ],
   "patch_notes": [
+    {
+      "version": "0.6.0",
+      "date": "2026-12-07",
+      "title": {
+        "en": "v0.6.0 Unified 2D & 3D Asset Studio (E06): Managed Codex CLI Orders, 2D Alpha Lightbox, Three.js Parametric Modeler & Blender Headless Bridge",
+        "zh": "v0.6.0 统一 2D/3D 游戏资产工坊（E06）：托管 Codex CLI 产图/建模指令、2D 透明灯箱、Three.js 参数建模器与 Blender 无头桥接",
+        "ja": "v0.6.0 統合 2D/3D アセットスタジオ（E06）：Codex CLI 委託オーダー・2D アルファライトボックス・Three.js パラメトリックモデラー＆ Blender 連携",
+        "ko": "v0.6.0 통합 2D/3D 에셋 스튜디오(E06): Codex CLI 위탁 오더 · 2D 알파 라이트박스 · Three.js 파라메트릭 모델러 & Blender 브리지"
+      },
+      "highlights": {
+        "en": [
+          "Pure-Rust <10 ms Unified 2D & 3D Asset Registry (`E06` / `assets/*.toml`, 100% Free): deterministic parser & budget gate for 3D (`.glb`/`.gltf`/`.obj`/`.fbx`/`.blend` — tris, verts, materials, texture px, bounds, sockets, UVs, animations) and 2D (`.png`/`.jpg`/`.webp`/`.gif`/`.svg` — pixel dimensions, RGBA alpha, power-of-two, aspect ratio, file KB) with bidirectional `entity_ref <-> asset_id / icon_asset_id / portrait_asset_id / sprite_asset_id` integrity checks",
+          "Managed Codex CLI & Claude Code 2D/3D Asset Orders (`kirino asset order` / Desktop Order Composer): drop reference images and/or a text prompt to generate an E06-contracted job brief (`assets/jobs/<id>.toml` + `.md`) and ready-to-run `codex exec -i ...` command — Kirino Go hot-reloads the produced file, audits it against E06 budgets, and generates 1-click repair commands if anything fails",
+          "Built-in 2D Alpha Lightbox (checkerboard/dark/light backdrop, zoom, pixel-art crisp mode), Three.js WebGL2 Parametric GLB 2.0 Modeler (pure-Rust procedural GLB compiler for Weapon/Character/Prop/Tile/VFX), and Headless Blender 3.6/4.x Bridge (`blender/kirino_blender_pipeline.py` normalize/decimate/bake/GLB export)",
+          "Expanded 13-Tool Native Stdio MCP Server (`kirino_list_3d_assets`, `kirino_generate_3d_asset`, `kirino_blender_bridge`, `kirino_create_3d_asset_order`) + `kirino asset` CLI + auto-hydrated showcase 2D/3D assets for existing workspaces"
+        ],
+        "zh": [
+          "纯 Rust `<10 ms` 统一 2D & 3D 资产账本（`E06` / `assets/*.toml`，100% 免费）：零外部依赖自动解析 3D（`.glb`/`.gltf`/`.obj`/`.fbx`/`.blend` 面数、顶点、材质、贴图、包围盒、挂点、UV、动画）与 2D（`.png`/`.jpg`/`.webp`/`.gif`/`.svg` 像素尺寸、RGBA 透明通道、2 的幂次、宽高比、体积 KB），并执行 `entity_ref <-> asset_id / icon_asset_id / portrait_asset_id / sprite_asset_id` 双向一致性体检",
+          "托管 Codex CLI / Claude Code 2D & 3D 资产生产工单（`kirino asset order` 与桌面端「AI 托管产资产」工坊）：把参考图或文字交给 Kirino Go，一键生成带 E06 验收契约的工单（`assets/jobs/<id>.toml` + `.md`）与可直接执行的 `codex exec -i ...` 命令；Codex 产图/建模落地后 Kirino 自动热重载验货，不合格一键生成返工指令",
+          "内置 2D 透明背景灯箱（棋盘格/深色/浅色切换、缩放、像素画锐利模式）、Three.js WebGL2 实时预览与纯 Rust 参数化 GLB 2.0 建模器（武器/角色/道具/地块/特效），以及 Blender 3.6/4.x 无头桥接流水线（`blender/kirino_blender_pipeline.py` 自动归一化/减面/烘焙/导出 GLB）",
+          "本地 stdio MCP 扩展至 13 个确定性工具（新增 `kirino_list_3d_assets`、`kirino_generate_3d_asset`、`kirino_blender_bridge`、`kirino_create_3d_asset_order`）+ `kirino asset` 全套 CLI，旧版用户升级后自动补齐样板 2D/3D 演示资产"
+        ],
+        "ja": [
+          "純 Rust `<10 ms` 統合 2D ＆ 3D アセット台帳（`E06` / `assets/*.toml`・完全無料）：3D（`.glb`/`.gltf`/`.obj`/`.fbx`/`.blend` のポリゴン数・頂点・マテリアル・テクスチャ・寸法・ソケット・UV・アニメ）と 2D（`.png`/`.jpg`/`.webp`/`.gif`/`.svg` の解像度・RGBA 透過・2 のべき乗・アスペクト比・容量 KB）を即時解析し、エンティティとの双方向参照を自動検証",
+          "Codex CLI / Claude Code 委託アセット制作オーダー（`kirino asset order` ＆ デスクトップ工坊）：参考画像やテキストから E06 契約書（`assets/jobs/<id>.toml` ＋ `.md`）と即実行可能な `codex exec -i ...` コマンドを自動生成。生成後のホットリロード検品とワンクリック修正指示まで一貫管理",
+          "2D アルファ透過ライトボックス（チェッカー／暗／明切替・ズーム・ドット絵鮮明表示）、Three.js WebGL2 ＆ 純 Rust プロシージャル GLB 2.0 パラメトリックモデラー、Blender 3.6/4.x ヘッドレス連携（`blender/kirino_blender_pipeline.py`）を標準搭載",
+          "ローカル stdio MCP を 13 ツールへ拡張（`kirino_list_3d_assets` / `kirino_generate_3d_asset` / `kirino_blender_bridge` / `kirino_create_3d_asset_order` 追加）＋ `kirino asset` CLI 完全無料開放"
+        ],
+        "ko": [
+          "순수 Rust `<10 ms` 통합 2D & 3D 에셋 레지스트리(`E06` / `assets/*.toml`, 100% 무료): 3D(`.glb`/`.gltf`/`.obj`/`.fbx`/`.blend` 폴리곤·정점·머티리얼·텍스처·치수·소켓·UV·애니메이션)와 2D(`.png`/`.jpg`/`.webp`/`.gif`/`.svg` 해상도·RGBA 알파·2의 거듭제곱·종횡비·용량 KB)를 즉시 검사하고 엔티티 양방향 바인딩을 검증",
+          "Codex CLI / Claude Code 위탁 2D·3D 에셋 제작 오더(`kirino asset order` 및 데스크톱 오더 빌더): 레퍼런스 이미지나 텍스트만 넣으면 E06 검수 계약서(`assets/jobs/<id>.toml` + `.md`)와 바로 실행 가능한 `codex exec -i ...` 명령을 생성하며, 산출물 자동 핫리로드 검수 및 원클릭 재작업 명령까지 관리",
+          "2D 알파 라이트박스(체커보드/다크/라이트·확대·픽셀아트 선명 모드), Three.js WebGL2 & 순수 Rust 절차적 GLB 2.0 파라메트릭 모델러, Blender 3.6/4.x 헤드리스 브리지(`blender/kirino_blender_pipeline.py`) 기본 내장",
+          "로컬 stdio MCP 13개 결정론적 도구로 확장(`kirino_list_3d_assets`, `kirino_generate_3d_asset`, `kirino_blender_bridge`, `kirino_create_3d_asset_order` 추가) + `kirino asset` CLI 전면 무료 개방"
+        ]
+      }
+    },
     {
       "version": "0.5.0",
       "date": "2026-12-04",
