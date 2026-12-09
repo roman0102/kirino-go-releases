@@ -557,28 +557,28 @@
       "highlights": {
         "en": [
           "1. Ingest & Versioned Vault (`kirino asset ingest` / Desktop Ingest Modal): drop raw PNG/JPG/WebP/GLB batches to auto-register, rename by rule, compute SHA-256, archive previous revisions in `.kirino/assets/.history/`, and roll back any asset in 1 click",
-          "2. Style-Consistent Prompt Studio (`kirino asset prompt` / Desktop Prompt Studio): compiles entity stats, art style guide, palette locks, spritesheet grid specs (`cols×rows`), and reference slots into ready-to-paste briefs for Nano Banana 3, OpenAI Image, Midjourney, Codex CLI & Blender",
+          "2. Style-Consistent Prompt Studio (`kirino asset prompt` / Desktop Prompt Studio): compiles entity stats, art style guide, palette locks, spritesheet grid specs (`cols×rows`), and reference slots into ready-to-paste briefs for Nano Banana 3, OpenAI Image, Midjourney, ComfyUI & Codex CLI",
           "3. Pure-Rust E06+ Pixel & Spritesheet Auditor (`image_pixel.rs` + `SpritesheetPlayer`): inspects real RGBA transparency, detects fake-transparent solid backgrounds & white halo fringes, slices `cols×rows` spritesheets to flag empty cells or cross-cell bleed, and plays animated directional loops inside Desktop",
           "4. Asset Property Lifecycle, Prune & BOM (`kirino asset status / prune / bom`): track `draft -> review -> approved -> archived`, detect unregistered/duplicate/unused/unbound files, and export Markdown + CSV Asset Bills of Materials",
-          "5. 5-Engine Typed Asset Manifests, SHA-256 Incremental Sync & E05 Zero-404 Gate (`kirino_ingest_assets`..`kirino_sync_assets`, now 18 MCP tools): syncs only `approved` assets into UE5 / Godot / Unity / TypeScript / Roblox while removing stale archived files (`NULLSECTOR` pilot: 13/13 E05 PASS, 67 synced / 24 archived pruned, 37.52 MiB)"
+          "5. 5-Engine Typed Asset Manifests, SHA-256 Incremental Sync & E05 Zero-404 Gate (`kirino_ingest_assets`..`kirino_export_asset_bom`, now 18 MCP tools): syncs only `approved` assets into UE5 / Godot / Unity / TypeScript / Roblox while removing stale archived files (`NULLSECTOR` pilot: 13/13 E05 PASS, 67 synced / 24 archived pruned, 37.52 MiB)"
         ],
         "zh": [
           "1. 一键收图与版本保险箱（`kirino asset ingest` / 桌面端收图弹窗）：拖入整批 PNG/JPG/WebP/GLB 自动规范命名、登记账本、计算 SHA-256，并将旧版自动备份至 `.kirino/assets/.history/`，支持随时一键回滚",
-          "2. 风格锁定的提示词工坊（`kirino asset prompt` / 桌面端 Prompt Studio）：根据实体数值、画风规范、色板、序列帧 `cols×rows` 网格和参考图，一键编译面向 Nano Banana 3 / OpenAI / Midjourney / Codex CLI / Blender 的零跑偏生图提示词",
+          "2. 风格锁定的提示词工坊（`kirino asset prompt` / 桌面端 Prompt Studio）：根据实体数值、画风规范、色板、序列帧 `cols×rows` 网格和参考图，一键编译面向 Nano Banana 3 / OpenAI / Midjourney / ComfyUI / Codex CLI 的零跑偏生图提示词",
           "3. 纯 Rust E06+ 像素级与序列帧验图引擎（`image_pixel.rs` + 序列帧动画播放器）：零外部依赖解码像素，自动揪出伪透明纯色底/白边毛刺、逐格校验 `cols×rows` 空帧与跨格串色，桌面端内置分方向逐帧播放与透明灯箱",
           "4. 资产全生命周期、清理与 BOM 盘点（`kirino asset status / prune / bom`）：支持 `draft -> review -> approved -> archived` 状态流转，自动扫描孤儿/重复/过期/未绑定文件，一键导出 Markdown + CSV 资产清单",
           "5. 五大引擎强类型资产清单、SHA-256 增量同步与 E05 零 404 门禁（本地 MCP 扩充至 18 工具）：`--approved-only` 仅同步现役过审资产并自动清除废稿，端到端实证 `NULLSECTOR`（E05 13/13 全绿、67 现役同步 / 24 旧稿自动淘汰、37.52 MiB）"
         ],
         "ja": [
           "1. 一括取込＆世代履歴ボルト（`kirino asset ingest` / デスクトップ取込モーダル）：PNG/JPG/WebP/GLB を自動命名・台帳登録・SHA-256 算出し、旧版を `.kirino/assets/.history/` へ退避してワンクリックでロールバック可能",
-          "2. スタイル固定プロンプト工房（`kirino asset prompt` / Prompt Studio）：エンティティ設定・画風ガイド・配色・`cols×rows` スプライト規格から Nano Banana 3 / OpenAI / Midjourney / Codex CLI / Blender 向けプロンプトを確定生成",
+          "2. スタイル固定プロンプト工房（`kirino asset prompt` / Prompt Studio）：エンティティ設定・画風ガイド・配色・`cols×rows` スプライト規格から Nano Banana 3 / OpenAI / Midjourney / ComfyUI / Codex CLI 向けプロンプトを確定生成",
           "3. 純 Rust E06+ ピクセル＆スプライトシート検品（`image_pixel.rs` ＋ `SpritesheetPlayer`）：実透過率・疑似透過背景・白フチ滲み・空セル＆隣接セル漏れを即時検出し、デスクトップ内で方向別アニメ再生に対応",
           "4. ライフサイクル管理・整理・BOM 出力（`kirino asset status / prune / bom`）：`draft -> review -> approved -> archived` 状態管理、未登録／重複／未使用検出、Markdown ＋ CSV 資産台帳出力を搭載",
           "5. 5 エンジン型付きアセットマニフェスト・SHA-256 差分同期＆ E05 ゼロ 404 監査（MCP 18 ツールへ拡張）：承認済み資産のみ同期し旧退避ファイルを自動削除（`NULLSECTOR` 実証：E05 13/13 合格・67 同期 / 24 退避整理・37.52 MiB）"
         ],
         "ko": [
           "1. 일괄 수집 및 버전 히스토리 금고(`kirino asset ingest` / 데스크톱 수집 모달): PNG/JPG/WebP/GLB 배치를 자동 네이밍·등록·SHA-256 해싱하고 이전 버전을 `.kirino/assets/.history/`에 보존해 원클릭 롤백 지원",
-          "2. 스타일 고정 프롬프트 스튜디오(`kirino asset prompt` / Prompt Studio): 엔티티 스탯·아트 가이드·팔레트·`cols×rows` 스프라이트 규격으로 Nano Banana 3 / OpenAI / Midjourney / Codex CLI / Blender용 프롬프트를 결정론적으로 컴파일",
+          "2. 스타일 고정 프롬프트 스튜디오(`kirino asset prompt` / Prompt Studio): 엔티티 스탯·아트 가이드·팔레트·`cols×rows` 스프라이트 규격으로 Nano Banana 3 / OpenAI / Midjourney / ComfyUI / Codex CLI용 프롬프트를 결정론적으로 컴파일",
           "3. 순수 Rust E06+ 픽셀·스프라이트시트 정밀 검수(`image_pixel.rs` + `SpritesheetPlayer`): 실제 RGBA 알파·가짜 투명 배경·흰색 외곽 번짐·빈 셀/경계 침범을 탐지하고 데스크톱에서 방향별 애니메이션을 즉시 재생",
           "4. 에셋 수명주기·정리·BOM 내보내기(`kirino asset status / prune / bom`): `draft -> review -> approved -> archived` 상태 관리, 미등록/중복/미바인딩 탐지 및 Markdown + CSV 에셋 BOM 생성",
           "5. 5대 엔진 타입 에셋 매니페스트·SHA-256 증분 동기화 및 E05 제로 404 게이트(MCP 18개 도구로 확장): 승인된 에셋만 동기화하고 폐기 파일을 자동 정리(`NULLSECTOR` 실증: E05 13/13 통과 · 67 동기화 / 24 보관 정리 · 37.52 MiB)"
