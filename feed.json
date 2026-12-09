@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-09T11:10:00Z",
+  "updated_at": "2026-12-09T15:50:00Z",
   "featured_poster": {
     "id": "ash-chronicles-spotlight",
     "badge": {
@@ -62,24 +62,24 @@
       "thumb": "./assets/showcase/nullsector-kirino-audit.jpg",
       "featured": true,
       "is_new": true,
-      "badge": "KIRINO E01–E06 · LIVE",
+      "badge": "KIRINO E01–E06+ · LIVE",
       "play_url": "https://roman0102.github.io/nullsector/",
       "modules": [
         "E01–E03 43 Entities",
         "E04 B1–B4 FSM",
-        "E05 11/11 · E06 ×91"
+        "E05 13/13 · E06+ ×91"
       ],
       "stats": {
-        "en": "43 entities · 5 egglog · 91 E06 assets",
-        "zh": "43 实体 · 5 条 egglog · 91 项 E06 资产",
-        "ja": "43 項目 · 5 egglog · 91 E06 アセット",
-        "ko": "43 항목 · 5 egglog · 91 E06 에셋"
+        "en": "43 entities · 67 synced / 24 archived · 37.5 MiB",
+        "zh": "43 实体 · 67 现役同步 / 24 归档 · 37.5 MiB",
+        "ja": "43 項目 · 67 同期 / 24 退避 · 37.5 MiB",
+        "ko": "43 항목 · 67 동기화 / 24 보관 · 37.5 MiB"
       },
       "summary": {
-        "en": "Kirino Go v0.6.0 end-to-end AI guardrail showcase (E05 11/11 PASS, E06 91/91 PASS): frozen KIRINO_DB kept Codex & art generation 100% deterministic across 43 entities, 5 egglog rules & 16 B1–B4 states — live playable in browser.",
-        "zh": "Kirino Go v0.6.0 全流程管住 AI 交付实战包（E05 11/11 + E06 91/91 全绿）：用只读 KIRINO_DB 与 5 条 egglog 规则彻底消除 Codex 数值幻觉，统一验收 75 张 2D + 16 个 GLB 并交付在线可玩成品。",
-        "ja": "Kirino Go v0.6.0 全工程ガードレール実証パック（E05 11/11・E06 91/91 PASS）：凍結 KIRINO_DB と egglog 5 規則で AI 開発の数値破綻をゼロ化し、ブラウザ即遊べる完成作まで納品。",
-        "ko": "Kirino Go v0.6.0 전 공정 AI 가드레일 실증 팩(E05 11/11 · E06 91/91 PASS): 동결 KIRINO_DB와 egglog 5규칙으로 AI 수치 환각을 차단하고 브라우저 즉시 플레이 완성작까지 납품."
+        "en": "Kirino Go v0.7.0 5-step asset & rule showcase (E05 13/13 PASS, E06+ 91/91 pixel & spritesheet PASS): frozen KIRINO_DB drives 43 entities, 40-frame chibi spritesheet metadata & SHA-256 asset sync (auto-pruned 24 legacy files, 37.52 MiB live WebGL2 build).",
+        "zh": "Kirino Go v0.7.0 五步资产管线全流程实战包（E05 13/13 + E06+ 像素与 40 帧网格全绿）：只读 KIRINO_DB 驱动 43 实体、序列帧元数据与 SHA-256 增量资产同步（自动淘汰 24 个旧文件，37.52 MiB 在线即玩）。",
+        "ja": "Kirino Go v0.7.0 5 段階アセット管線実証パック（E05 13/13・E06+ 91/91 ピクセル＆40コマ全合格）：凍結 KIRINO_DB で 43 項目・スプライト格子・SHA-256 同期を統合管理（旧 24 資産を自動整理し 37.52 MiB で公開）。",
+        "ko": "Kirino Go v0.7.0 5단계 에셋 파이프라인 실증 팩(E05 13/13 · E06+ 91/91 픽셀·40프레임 검증 통과): 동결 KIRINO_DB가 43 엔티티·스프라이트 메타·SHA-256 증분 동기화를 통합 관리(구형 24개 자동 정리, 37.52 MiB 즉시 플레이)."
       },
       "kpack_url": "https://raw.githubusercontent.com/roman0102/kirino-go-releases/main/packs/nullsector.kpack",
       "detail_url": "https://kirinoloot.com/go#showcase-nullsector"
@@ -545,6 +545,46 @@
     }
   ],
   "patch_notes": [
+    {
+      "version": "0.7.0",
+      "date": "2026-12-09",
+      "title": {
+        "en": "v0.7.0 5-Step Game Asset Property Management Pipeline (E06+): Batch Ingest, Prompt Studio, Pixel & Spritesheet Audit, Version Rollback & 5-Engine SHA-256 Asset Sync",
+        "zh": "v0.7.0 五步游戏素材财产管理管线（E06+）：一键收图、提示词工坊、像素级与序列帧验图、生命周期/版本回滚/BOM 盘点与五大引擎增量同步",
+        "ja": "v0.7.0 5 段階ゲーム素材資産パイプライン（E06+）：一括取込・プロンプト工房・ピクセル＆スプライト検品・世代ロールバック＆ 5 エンジン SHA-256 同期",
+        "ko": "v0.7.0 5단계 게임 에셋 자산 파이프라인(E06+): 일괄 수집 · 프롬프트 스튜디오 · 픽셀/스프라이트 검수 · 버전 롤백 및 5대 엔진 SHA-256 증분 동기화"
+      },
+      "highlights": {
+        "en": [
+          "1. Ingest & Versioned Vault (`kirino asset ingest` / Desktop Ingest Modal): drop raw PNG/JPG/WebP/GLB batches to auto-register, rename by rule, compute SHA-256, archive previous revisions in `.kirino/assets/.history/`, and roll back any asset in 1 click",
+          "2. Style-Consistent Prompt Studio (`kirino asset prompt` / Desktop Prompt Studio): compiles entity stats, art style guide, palette locks, spritesheet grid specs (`cols×rows`), and reference slots into ready-to-paste briefs for Nano Banana 3, OpenAI Image, Midjourney, Codex CLI & Blender",
+          "3. Pure-Rust E06+ Pixel & Spritesheet Auditor (`image_pixel.rs` + `SpritesheetPlayer`): inspects real RGBA transparency, detects fake-transparent solid backgrounds & white halo fringes, slices `cols×rows` spritesheets to flag empty cells or cross-cell bleed, and plays animated directional loops inside Desktop",
+          "4. Asset Property Lifecycle, Prune & BOM (`kirino asset status / prune / bom`): track `draft -> review -> approved -> archived`, detect unregistered/duplicate/unused/unbound files, and export Markdown + CSV Asset Bills of Materials",
+          "5. 5-Engine Typed Asset Manifests, SHA-256 Incremental Sync & E05 Zero-404 Gate (`kirino_ingest_assets`..`kirino_sync_assets`, now 18 MCP tools): syncs only `approved` assets into UE5 / Godot / Unity / TypeScript / Roblox while removing stale archived files (`NULLSECTOR` pilot: 13/13 E05 PASS, 67 synced / 24 archived pruned, 37.52 MiB)"
+        ],
+        "zh": [
+          "1. 一键收图与版本保险箱（`kirino asset ingest` / 桌面端收图弹窗）：拖入整批 PNG/JPG/WebP/GLB 自动规范命名、登记账本、计算 SHA-256，并将旧版自动备份至 `.kirino/assets/.history/`，支持随时一键回滚",
+          "2. 风格锁定的提示词工坊（`kirino asset prompt` / 桌面端 Prompt Studio）：根据实体数值、画风规范、色板、序列帧 `cols×rows` 网格和参考图，一键编译面向 Nano Banana 3 / OpenAI / Midjourney / Codex CLI / Blender 的零跑偏生图提示词",
+          "3. 纯 Rust E06+ 像素级与序列帧验图引擎（`image_pixel.rs` + 序列帧动画播放器）：零外部依赖解码像素，自动揪出伪透明纯色底/白边毛刺、逐格校验 `cols×rows` 空帧与跨格串色，桌面端内置分方向逐帧播放与透明灯箱",
+          "4. 资产全生命周期、清理与 BOM 盘点（`kirino asset status / prune / bom`）：支持 `draft -> review -> approved -> archived` 状态流转，自动扫描孤儿/重复/过期/未绑定文件，一键导出 Markdown + CSV 资产清单",
+          "5. 五大引擎强类型资产清单、SHA-256 增量同步与 E05 零 404 门禁（本地 MCP 扩充至 18 工具）：`--approved-only` 仅同步现役过审资产并自动清除废稿，端到端实证 `NULLSECTOR`（E05 13/13 全绿、67 现役同步 / 24 旧稿自动淘汰、37.52 MiB）"
+        ],
+        "ja": [
+          "1. 一括取込＆世代履歴ボルト（`kirino asset ingest` / デスクトップ取込モーダル）：PNG/JPG/WebP/GLB を自動命名・台帳登録・SHA-256 算出し、旧版を `.kirino/assets/.history/` へ退避してワンクリックでロールバック可能",
+          "2. スタイル固定プロンプト工房（`kirino asset prompt` / Prompt Studio）：エンティティ設定・画風ガイド・配色・`cols×rows` スプライト規格から Nano Banana 3 / OpenAI / Midjourney / Codex CLI / Blender 向けプロンプトを確定生成",
+          "3. 純 Rust E06+ ピクセル＆スプライトシート検品（`image_pixel.rs` ＋ `SpritesheetPlayer`）：実透過率・疑似透過背景・白フチ滲み・空セル＆隣接セル漏れを即時検出し、デスクトップ内で方向別アニメ再生に対応",
+          "4. ライフサイクル管理・整理・BOM 出力（`kirino asset status / prune / bom`）：`draft -> review -> approved -> archived` 状態管理、未登録／重複／未使用検出、Markdown ＋ CSV 資産台帳出力を搭載",
+          "5. 5 エンジン型付きアセットマニフェスト・SHA-256 差分同期＆ E05 ゼロ 404 監査（MCP 18 ツールへ拡張）：承認済み資産のみ同期し旧退避ファイルを自動削除（`NULLSECTOR` 実証：E05 13/13 合格・67 同期 / 24 退避整理・37.52 MiB）"
+        ],
+        "ko": [
+          "1. 일괄 수집 및 버전 히스토리 금고(`kirino asset ingest` / 데스크톱 수집 모달): PNG/JPG/WebP/GLB 배치를 자동 네이밍·등록·SHA-256 해싱하고 이전 버전을 `.kirino/assets/.history/`에 보존해 원클릭 롤백 지원",
+          "2. 스타일 고정 프롬프트 스튜디오(`kirino asset prompt` / Prompt Studio): 엔티티 스탯·아트 가이드·팔레트·`cols×rows` 스프라이트 규격으로 Nano Banana 3 / OpenAI / Midjourney / Codex CLI / Blender용 프롬프트를 결정론적으로 컴파일",
+          "3. 순수 Rust E06+ 픽셀·스프라이트시트 정밀 검수(`image_pixel.rs` + `SpritesheetPlayer`): 실제 RGBA 알파·가짜 투명 배경·흰색 외곽 번짐·빈 셀/경계 침범을 탐지하고 데스크톱에서 방향별 애니메이션을 즉시 재생",
+          "4. 에셋 수명주기·정리·BOM 내보내기(`kirino asset status / prune / bom`): `draft -> review -> approved -> archived` 상태 관리, 미등록/중복/미바인딩 탐지 및 Markdown + CSV 에셋 BOM 생성",
+          "5. 5대 엔진 타입 에셋 매니페스트·SHA-256 증분 동기화 및 E05 제로 404 게이트(MCP 18개 도구로 확장): 승인된 에셋만 동기화하고 폐기 파일을 자동 정리(`NULLSECTOR` 실증: E05 13/13 통과 · 67 동기화 / 24 보관 정리 · 37.52 MiB)"
+        ]
+      }
+    },
     {
       "version": "0.6.0",
       "date": "2026-12-07",
