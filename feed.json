@@ -59,27 +59,27 @@
       "file_name": "nullsector.kpack",
       "size_bytes": 9784,
       "sha256": "517a64a11f88901113d65e6e498124a9ba50ae318848a444a70f47c0c196c4c8",
-      "thumb": "./assets/showcase/nullsector-b1-combat.jpg",
+      "thumb": "./assets/showcase/nullsector-kirino-audit.jpg",
       "featured": true,
       "is_new": true,
-      "badge": "LIVE 2.5D · E06",
+      "badge": "KIRINO E01–E06 · LIVE",
       "play_url": "https://roman0102.github.io/nullsector/",
       "modules": [
-        "01 ⇄ 02 43 Entities",
-        "03 egglog ×5",
-        "04 B1–B4 FSM"
+        "E01–E03 43 Entities",
+        "E04 B1–B4 FSM",
+        "E05 11/11 · E06 ×91"
       ],
       "stats": {
-        "en": "43 entities · 5 rules · 7 nodes",
-        "zh": "43 实体 · 5 条经济规则 · 7 剧情节点",
-        "ja": "43 項目 · 5 経済規則 · 7 ノード",
-        "ko": "43 항목 · 5 경제 규칙 · 7 노드"
+        "en": "43 entities · 5 egglog · 91 E06 assets",
+        "zh": "43 实体 · 5 条 egglog · 91 项 E06 资产",
+        "ja": "43 項目 · 5 egglog · 91 E06 アセット",
+        "ko": "43 항목 · 5 egglog · 91 E06 에셋"
       },
       "summary": {
-        "en": "Live playable Three.js + TypeScript 2.5D action roguelite (E05 11/11 PASS): 40-frame chibi hero Seinorin, 6 weapons, 3 skills, 6 implants, 4 meta upgrades, 8 enemies, 3 bosses & 4 sectors (B1–B4).",
-        "zh": "完整可在线试玩的 Three.js + TypeScript 2.5D 双摇杆动作肉鸽（官方 E05 11/11 PASS）：40 帧 Q 版主角清野凛、6 把武器、3 技能、6 芯片、4 项局外强化、8 类敌人、3 大首领与 B1–B4 四大地下扇区。",
-        "ja": "ブラウザで即遊べる Three.js + TypeScript 2.5D アクションローグライト（E05 11/11 PASS）：40 フレームSD主人公・武器 6 種・スキル 3 種・インプラント 6 種・敵 8 種・ボス 3 体・B1〜B4 収録。",
-        "ko": "브라우저에서 바로 플레이하는 Three.js + TypeScript 2.5D 액션 로그라이트(E05 11/11 PASS): 40프레임 SD 주인공·무기 6종·스킬 3종·임플란트 6종·적 8종·보스 3종·B1~B4 수록."
+        "en": "Kirino Go v0.6.0 end-to-end AI guardrail showcase (E05 11/11 PASS, E06 91/91 PASS): frozen KIRINO_DB kept Codex & art generation 100% deterministic across 43 entities, 5 egglog rules & 16 B1–B4 states — live playable in browser.",
+        "zh": "Kirino Go v0.6.0 全流程管住 AI 交付实战包（E05 11/11 + E06 91/91 全绿）：用只读 KIRINO_DB 与 5 条 egglog 规则彻底消除 Codex 数值幻觉，统一验收 75 张 2D + 16 个 GLB 并交付在线可玩成品。",
+        "ja": "Kirino Go v0.6.0 全工程ガードレール実証パック（E05 11/11・E06 91/91 PASS）：凍結 KIRINO_DB と egglog 5 規則で AI 開発の数値破綻をゼロ化し、ブラウザ即遊べる完成作まで納品。",
+        "ko": "Kirino Go v0.6.0 전 공정 AI 가드레일 실증 팩(E05 11/11 · E06 91/91 PASS): 동결 KIRINO_DB와 egglog 5규칙으로 AI 수치 환각을 차단하고 브라우저 즉시 플레이 완성작까지 납품."
       },
       "kpack_url": "https://raw.githubusercontent.com/roman0102/kirino-go-releases/main/packs/nullsector.kpack",
       "detail_url": "https://kirinoloot.com/go#showcase-nullsector"
