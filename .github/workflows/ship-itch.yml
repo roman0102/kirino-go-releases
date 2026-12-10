@@ -75,6 +75,8 @@ jobs:
           ITCH_TARGET: ${{ vars.ITCH_TARGET || 'kirinogo/kirino-go' }}
         run: |
           set -euo pipefail
+          echo "==> Verifying BUTLER_API_KEY auth against ${ITCH_TARGET}..."
+          butler status "${ITCH_TARGET}"
           EXTRA_FLAGS="--if-changed"
           if [ "$DRY_RUN" = "true" ]; then
             EXTRA_FLAGS="$EXTRA_FLAGS --dry-run"
