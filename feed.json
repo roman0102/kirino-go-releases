@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-09T15:50:00Z",
+  "updated_at": "2026-12-10T11:30:00Z",
   "featured_poster": {
     "id": "ash-chronicles-spotlight",
     "badge": {
@@ -545,6 +545,42 @@
     }
   ],
   "patch_notes": [
+    {
+      "version": "0.8.0",
+      "date": "2026-12-10",
+      "title": {
+        "en": "v0.8.0 Multi-Tool Collaboration Workspace, Kirino Purple & Mint Design System & Beginner-Friendly Guided UI",
+        "zh": "v0.8.0 Slack × Codex 多工具协同工作台、Kirino 紫 & 薄荷绿全新视觉与新手引导式交互",
+        "ja": "v0.8.0 マルチツール協業ワークスペース・Kirino パープル＆ミント刷新・初心者ガイド UI",
+        "ko": "v0.8.0 멀티 툴 협업 워크스페이스 · Kirino 퍼플 & 민트 디자인 개편 · 초보자 가이드 UI"
+      },
+      "highlights": {
+        "en": [
+          "1. Slack × Codex 4-Zone Collaboration Shell: far-left Workspace Project Switcher Rail, Activity Feed & To-Do List channels, dedicated local AI & tool channels (Codex Assistant, Claude Assistant + 18-tool MCP, Blender 3D, Sync to Engine), and global Ctrl/Cmd+K quick jump palette",
+          "2. Pure-Rust Isolated Local Tool Runner (0 API Keys · 100% Local): probes local Codex, Claude Code, Blender, Rojo & Godot installs, spawns strictly project-jailed subprocesses with live streaming logs & 1-click Stop, auto-runs health checks on exit, and supports instant Direct Run vs Copy Command Only toggle",
+          "3. Official Kirino Purple & KirinoLoot Mint Precision Theme: unified Obsidian Graphite chassis (#090b0f–#1e2535) with Kirino Purple (#6b33d2 / #a78bfa) and KirinoLoot Mint (#2edba8) across every view, chart, 3D viewport helper, and terminal log",
+          "4. Beginner-Friendly Guided Copy (EN / ZH / JA / KO): replaced dense compiler jargon with plain-language navigation, 3-step clickable starter cards inside empty channels, and persistent per-project thread history stored cleanly in `.kirino-workspace/threads.json`"
+        ],
+        "zh": [
+          "1. Slack × Codex 四区协同工作台：最左侧项目切换轨道、协作动态与待办清单频道、专属本地 AI 与工具助手频道（Codex 助手、Claude 助手 + 18 工具 MCP、Blender 3D、同步到引擎），以及全局 Ctrl/Cmd+K 快速搜索跳转面板",
+          "2. 纯 Rust 本机工具隔离直跑引擎（免 Key · 100% 本地免费）：自动探测本机 Codex / Claude Code / Blender / Rojo / Godot 状态，严格在当前项目目录内启动隔离进程并实时回传日志、支持一键停止与自动复检，并可随时在「直接运行 / 只复制命令」之间切换",
+          "3. 官方 Kirino 紫 & 薄荷绿精密视觉体系：全桌面端统一黑曜石底盘（#090b0f–#1e2535）× Kirino 紫（#6b33d2 / #a78bfa）× 薄荷绿（#2edba8），覆盖 00–06 核心界面、曲线图表、3D 视口辅助线与实时日志终端",
+          "4. 新手友好引导式文案（四语同步）：全面精简生僻技术词堆砌，在空白协作页内置「新手三步一键上手」引导按钮，并自动将每个项目的本地协作记录安全持久化至 `.kirino-workspace/threads.json`（自动排除在 `.kpack` 分享包外）"
+        ],
+        "ja": [
+          "1. Slack × Codex 型 4 ゾーン協業ワークスペース：左端プロジェクト切替レール、アクティビティ＆やることリスト、ローカル AI・ツール専用チャンネル（Codex / Claude + MCP 18 ツール / Blender 3D / エンジン同期）、グローバル Ctrl/Cmd+K 検索パレットを搭載",
+          "2. 純 Rust プロジェクト隔離ローカル実行（API キー不要・100% ローカル）：PC 上の Codex / Claude / Blender / Rojo / Godot を自動検出し、プロジェクト内に厳密隔離してリアルタイムログ配信＆ワンクリック停止に対応。「そのまま実行 / コマンドコピー」切替も完備",
+          "3. 公式 Kirino パープル＆ミントデザインへ全面刷新：黒曜石ダーク基盤に Kirino パープル (#6b33d2 / #a78bfa) とミント (#2edba8) を全ビュー・グラフ・3D ビューポート・ログへ統一適用",
+          "4. 初心者向けやさしいガイド UI（4 言語対応）：専門用語をわかりやすい日本語へ整理し、ワンクリック 3 ステップ導入ガイドとプロジェクト別ローカル履歴（`.kirino-workspace/threads.json`）を追加"
+        ],
+        "ko": [
+          "1. Slack × Codex 4영역 협업 워크스페이스: 좌측 프로젝트 전환 레일, 협업 피드·할 일 목록, 로컬 AI 및 도구 전용 채널(Codex 도우미 · Claude 도우미 + MCP 18종 · Blender 3D · 엔진 동기화), 글로벌 Ctrl/Cmd+K 빠른 검색 팔레트 탑재",
+          "2. 순수 Rust 프로젝트 격리 로컬 실행 엔진(API 키 불필요 · 100% 로컬): PC의 Codex / Claude / Blender / Rojo / Godot를 자동 감지해 프로젝트 폴더 안에서만 실시간 로그 스트리밍 및 원클릭 중지를 지원하며 「바로 실행 / 명령어만 복사」 전환 가능",
+          "3. 공식 Kirino 퍼플 & 민트 디자인 시스템 전면 통합: 옵시디언 다크 섀시에 Kirino 퍼플(#6b33d2 / #a78bfa)과 민트(#2edba8)를 전체 화면·차트·3D 뷰포트·터미널 로그에 통일 적용",
+          "4. 초보자 친화적 가이드 UI (4개 언어): 난해한 기술 용어를 쉬운 표현으로 다듬고 3단계 원클릭 시작 가이드와 프로젝트별 로컬 스레드 저장(`.kirino-workspace/threads.json`)을 지원"
+        ]
+      }
+    },
     {
       "version": "0.7.0",
       "date": "2026-12-09",
