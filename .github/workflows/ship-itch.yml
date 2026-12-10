@@ -1,0 +1,123 @@
+# Auto-generated & maintained with Kirino Ship (https://github.com/roman0102/kirino-ship)
+# One-time setup:
+#   1. Create an API key at https://itch.io/user/settings/api-keys
+#   2. Add it as repository secret `BUTLER_API_KEY` (recommended on public `roman0102/kirino-go-releases` for $0 Actions quota!)
+#   3. Optional: on itch.io Edit Game -> Uploads, keep channel Display Names version-free once;
+#      all future butler pushes preserve Display Names & OS checkboxes automatically!
+name: Ship to itch.io (butler)
+
+on:
+  release:
+    types: [published]
+  workflow_dispatch:
+    inputs:
+      tag:
+        description: "Published release tag in roman0102/kirino-go-releases (e.g. v0.8.0)"
+        required: true
+        default: "v0.8.0"
+        type: string
+      dry_run:
+        description: "Validate channels without uploading to itch.io"
+        required: false
+        default: false
+        type: boolean
+
+jobs:
+  push-itch:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check BUTLER_API_KEY configuration
+        id: guard
+        env:
+          BUTLER_API_KEY: ${{ secrets.BUTLER_API_KEY }}
+        run: |
+          if [ -z "$BUTLER_API_KEY" ]; then
+            echo "::notice::BUTLER_API_KEY secret is not configured yet. Add it under Settings -> Secrets and variables -> Actions to enable zero-touch itch.io uploads."
+            echo "ready=false" >> "$GITHUB_OUTPUT"
+          else
+            echo "ready=true" >> "$GITHUB_OUTPUT"
+          fi
+
+      - name: Install official itch.io butler CLI
+        if: steps.guard.outputs.ready == 'true'
+        run: |
+          curl -fsSL -o butler.zip https://broth.itch.zone/butler/linux-amd64/LATEST/archive/default
+          unzip -q butler.zip -d /usr/local/bin
+          chmod +x /usr/local/bin/butler
+          butler -V
+
+      - name: Download release builds from roman0102/kirino-go-releases
+        if: steps.guard.outputs.ready == 'true'
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          TAG: ${{ inputs.tag || github.event.release.tag_name }}
+        run: |
+          echo "VERSION=${TAG#v}" >> "$GITHUB_ENV"
+          mkdir -p release-assets
+          gh release download "$TAG" -R roman0102/kirino-go-releases -D release-assets \
+            -p "Kirino.Go_${TAG}_x64-setup.exe" \
+            -p "Kirino.Go_${TAG}_aarch64.dmg" \
+            -p "Kirino.Go_${TAG}_x64.dmg" \
+            -p "Kirino.Go_${TAG}_amd64.AppImage" \
+            -p "Kirino.Go_${TAG}_amd64.deb" \
+            -p "kirino-cli-${TAG}-x86_64-pc-windows-msvc.zip" \
+            -p "kirino-cli-${TAG}-aarch64-apple-darwin.tar.gz" \
+            -p "kirino-cli-${TAG}-x86_64-apple-darwin.tar.gz" \
+            -p "kirino-cli-${TAG}-x86_64-unknown-linux-gnu.tar.gz"
+          ls -lh release-assets
+
+      - name: Differential push all 9 versionless channels to kirinogo/kirino-go
+        if: steps.guard.outputs.ready == 'true'
+        env:
+          BUTLER_API_KEY: ${{ secrets.BUTLER_API_KEY }}
+          TAG: ${{ inputs.tag || github.event.release.tag_name }}
+          DRY_RUN: ${{ inputs.dry_run || false }}
+          ITCH_TARGET: ${{ vars.ITCH_TARGET || 'kirinogo/kirino-go' }}
+        run: |
+          set -euo pipefail
+          EXTRA_FLAGS="--if-changed"
+          if [ "$DRY_RUN" = "true" ]; then
+            EXTRA_FLAGS="$EXTRA_FLAGS --dry-run"
+          fi
+
+          push_one() {
+            local file="$1"
+            local channel="$2"
+            if [ -e "$file" ]; then
+              echo "==> Pushing $file -> ${ITCH_TARGET}:${channel} (v${VERSION})"
+              butler push "$file" "${ITCH_TARGET}:${channel}" --userversion "$VERSION" $EXTRA_FLAGS
+            fi
+          }
+
+          push_one "release-assets/Kirino.Go_${TAG}_x64-setup.exe" "windows-desktop"
+          push_one "release-assets/Kirino.Go_${TAG}_aarch64.dmg" "macos-arm64-desktop"
+          push_one "release-assets/Kirino.Go_${TAG}_x64.dmg" "macos-x64-desktop"
+          push_one "release-assets/Kirino.Go_${TAG}_amd64.deb" "linux-deb-desktop"
+
+          # Auto-wrap Linux AppImage with .itch.toml + 0755 FUSE-fallback launcher for itch desktop app
+          APPIMAGE="release-assets/Kirino.Go_${TAG}_amd64.AppImage"
+          if [ -f "$APPIMAGE" ]; then
+            STAGE="stage-linux-appimage"
+            mkdir -p "$STAGE"
+            cp "$APPIMAGE" "$STAGE/Kirino.Go_${TAG}_amd64.AppImage"
+            chmod 0755 "$STAGE/Kirino.Go_${TAG}_amd64.AppImage"
+            cat > "$STAGE/launch-kirino-go.sh" <<EOF
+          #!/usr/bin/env sh
+          set -eu
+          DIR="\$(CDPATH= cd -- "\$(dirname -- "\$0")" && pwd)"
+          APPIMAGE="\${DIR}/Kirino.Go_${TAG}_amd64.AppImage"
+          chmod +x "\${APPIMAGE}" 2>/dev/null || true
+          if [ ! -e /dev/fuse ] || [ ! -r /dev/fuse ] || [ ! -w /dev/fuse ] || { ! command -v fusermount3 >/dev/null 2>&1 && ! command -v fusermount >/dev/null 2>&1; }; then
+            export APPIMAGE_EXTRACT_AND_RUN=1
+          fi
+          exec "\${APPIMAGE}" "\$@"
+          EOF
+            chmod 0755 "$STAGE/launch-kirino-go.sh"
+            printf '[[actions]]\nname = "play"\npath = "launch-kirino-go.sh"\n' > "$STAGE/.itch.toml"
+            push_one "$STAGE" "linux-appimage-desktop"
+          fi
+
+          push_one "release-assets/kirino-cli-${TAG}-x86_64-pc-windows-msvc.zip" "windows-cli"
+          push_one "release-assets/kirino-cli-${TAG}-aarch64-apple-darwin.tar.gz" "macos-arm64-cli"
+          push_one "release-assets/kirino-cli-${TAG}-x86_64-apple-darwin.tar.gz" "macos-x64-cli"
+          push_one "release-assets/kirino-cli-${TAG}-x86_64-unknown-linux-gnu.tar.gz" "linux-cli"
