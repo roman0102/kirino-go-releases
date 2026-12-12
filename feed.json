@@ -1,6 +1,24 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-12T09:50:00Z",
+  "updated_at": "2026-12-12T11:20:00Z",
+  "releases": {
+    "stable": {
+      "version": "0.9.0",
+      "tag": "v0.9.0",
+      "prerelease": false,
+      "published_at": "2026-12-12T11:20:00Z",
+      "release_url": "https://github.com/roman0102/kirino-go-releases/releases/tag/v0.9.0",
+      "updater_manifest_url": "https://github.com/roman0102/kirino-go-releases/releases/download/v0.9.0/latest.json",
+      "platforms": ["windows", "macos", "linux"],
+      "installers": {
+        "windows": "https://github.com/roman0102/kirino-go-releases/releases/download/v0.9.0/Kirino.Go_v0.9.0_x64-setup.exe",
+        "macos_aarch64": "https://github.com/roman0102/kirino-go-releases/releases/download/v0.9.0/Kirino.Go_v0.9.0_aarch64.dmg",
+        "macos_x64": "https://github.com/roman0102/kirino-go-releases/releases/download/v0.9.0/Kirino.Go_v0.9.0_x64.dmg",
+        "linux": "https://github.com/roman0102/kirino-go-releases/releases/download/v0.9.0/Kirino.Go_v0.9.0_amd64.deb"
+      }
+    },
+    "preview": null
+  },
   "featured_poster": {
     "id": "ash-chronicles-spotlight",
     "badge": {
@@ -601,38 +619,42 @@
   ],
   "patch_notes": [
     {
-      "version": "0.9.0-preview.1",
+      "version": "0.9.0",
       "date": "2026-12-12",
       "title": {
-        "en": "v0.9.0-preview.1 GPT-6.3 Astra Persistent Cockpit, Batch 3D Blender Factory (MCP #19) & NEON DRIFT 3D Showcase",
-        "zh": "v0.9.0-preview.1 GPT-6.3 Astra 长时间挂机驾驶舱、3D 批量工厂（第 19 号 MCP）与 20 模型 3D 旗舰样板",
-        "ja": "v0.9.0-preview.1 GPT-6.3 Astra 長時間コックピット・3D 一括工場（MCP #19）・20体 3D 実証パック",
-        "ko": "v0.9.0-preview.1 GPT-6.3 Astra 장기 자율 콕핏 · 3D 일괄 공장 (MCP #19) & 20모델 3D 쇼케이스"
+        "en": "v0.9.0 GPT-6.3 Astra Persistent Cockpit, Batch 3D Blender Factory (MCP #19), NEON DRIFT 3D Showcase & Zero-403 Auto-Updater",
+        "zh": "v0.9.0 GPT-6.3 Astra 长时间挂机驾驶舱、3D 批量工厂（第 19 号 MCP）、20 模型 3D 旗舰样板与零限流自动更新器",
+        "ja": "v0.9.0 GPT-6.3 Astra 長時間コックピット・3D 一括工場（MCP #19）・20体 3D 実証パック・ゼロ制限自動更新",
+        "ko": "v0.9.0 GPT-6.3 Astra 장기 자율 콕핏 · 3D 일괄 공장 (MCP #19) · 20모델 3D 쇼케이스 · 무제한 자동 업데이트"
       },
       "highlights": {
         "en": [
-          "1. GPT-6.3 Astra Persistent Cockpit (Windows Fast Preview): native model & reasoning effort controls (including 24h `persistent` mode & 1-click `/goal` prompt copy), Playtest Video/Audio QA attachment hook, and automatic Pre-Run Safety Snapshots with 1-click Rollback in `.kirino-workspace/snapshots/`",
+          "1. GPT-6.3 Astra Persistent Cockpit: native model & reasoning effort controls (including 24h `persistent` mode & 1-click `/goal` prompt copy), Playtest Video/Audio QA attachment hook, and automatic Pre-Run Safety Snapshots with 1-click Rollback in `.kirino-workspace/snapshots/`",
           "2. Batch 3D Blender Factory (`kirino asset astra-batch` + MCP Tool #19 `kirino_create_astra_batch_order`): compiles 20+ 3D models (bounds in meters, triangle caps, UVs & sockets) into a <2.5K-token cache-prefix-locked contract to stay well below Astra's 272K long-context price cliff",
           "3. Official Tool-Gated Skill #3 (`kirino-astra-3d-factory.zip`): ships `check_astra_env.py` + `run_astra_3d_gate.py` enforcing E01–E06+ anti-hallucination checks every 5 models & E05 5-engine SHA-256 delivery sign-off",
-          "4. Official Showcase Pack #11 (`neon-drift-3d.kpack`): NEON DRIFT: Metro Heist with 20 watertight PBR `.glb` 3D models, 23 verified entities, `egglog` anti-infinite-money heist rules, 3-ending story FSM & playable offline Three.js 3D sandbox (E05 13/13 PASS)"
+          "4. Official Showcase Pack #11 (`neon-drift-3d.kpack`): NEON DRIFT: Metro Heist with 20 watertight PBR `.glb` 3D models, 23 verified entities, `egglog` anti-infinite-money heist rules, 3-ending story FSM & playable offline Three.js 3D sandbox (E05 13/13 PASS)",
+          "5. Upgraded Zero-403 Auto-Updater: 4-tier parallel CDN release check (`kirinoloot.com/go/feed.json` + GitHub Raw + GitHub Releases CDN) with native Windows system proxy & SOCKS5 support, eliminating false 'Offline' prompts on shared VPNs/proxies"
         ],
         "zh": [
-          "1. GPT-6.3 Astra 长时间挂机驾驶舱（Windows 快速预览版）：内置模型与推理深度切换（支持 24h `persistent` 挂机与一键复制 `/goal`）、试玩录屏/音频质检挂载，以及运行前自动安全快照与一键回滚（`.kirino-workspace/snapshots/`）",
+          "1. GPT-6.3 Astra 长时间挂机驾驶舱（全平台正式版）：内置模型与推理深度切换（支持 24h `persistent` 挂机与一键复制 `/goal`）、试玩录屏/音频质检挂载，以及运行前自动安全快照与一键回滚（`.kirino-workspace/snapshots/`）",
           "2. 3D 批量生产合同编译器（`kirino asset astra-batch` + 第 19 号 MCP `kirino_create_astra_batch_order`）：将 20+ 模型的米制包围盒、面数上限、UV 与挂点压缩为 <2.5K 词元固定前缀合同，远离 272K 双倍计费悬崖",
           "3. 官方工具门禁 Skill #3（`kirino-astra-3d-factory.zip`）：附带 `check_astra_env.py` 与 `run_astra_3d_gate.py`，每造 5 个模型自动过 E01–E06+ 反幻觉体检并打通五引擎 E05 交付验收",
-          "4. 官方第 11 号实战包（`neon-drift-3d.kpack`）：《霓虹漂移：都市劫案》内置 20 个纯 Rust 编译水密 PBR `.glb` 模型、23 实体、`egglog` 防无限刷钱规则、3 结局剧情与可玩 Three.js 3D 沙盒（E05 13/13 全绿）"
+          "4. 官方第 11 号实战包（`neon-drift-3d.kpack`）：《霓虹漂移：都市劫案》内置 20 个纯 Rust 编译水密 PBR `.glb` 模型、23 实体、`egglog` 防无限刷钱规则、3 结局剧情与可玩 Three.js 3D 沙盒（E05 13/13 全绿）",
+          "5. 零限流自动更新器升级：4 层零 403 CDN 并发检测（`kirinoloot.com` + GitHub Raw + Releases CDN）+ 原生读取 Windows 系统代理与 SOCKS5，彻底告别共享代理/VPN 下的「误报离线」"
         ],
         "ja": [
-          "1. GPT-6.3 Astra 長時間コックピット（Windows プレビュー）：モデル＆推論強度（24h `persistent`・`/goal` コピー）、プレイ動画/音声 QA 添付、実行前自動スナップショット＆1クリック復元（`.kirino-workspace/snapshots/`）を搭載",
+          "1. GPT-6.3 Astra 長時間コックピット：モデル＆推論強度（24h `persistent`・`/goal` コピー）、プレイ動画/音声 QA 添付、実行前自動スナップショット＆1クリック復元（`.kirino-workspace/snapshots/`）を全プラットフォーム対応",
           "2. 3D 一括契約コンパイラ（`kirino asset astra-batch`・MCP #19 `kirino_create_astra_batch_order`）：20 体以上の境界・ポリゴン上限・UV・ソケットを 2.5K トークン未満へ圧縮し 272K 課金崖を回避",
           "3. 公式実行型 Skill #3（`kirino-astra-3d-factory.zip`）：`check_astra_env.py` と `run_astra_3d_gate.py` により 5 体ごとの E01–E06+ 検証と 5 エンジン E05 出荷監査を自動化",
-          "4. 公式パック #11（`neon-drift-3d.kpack`）：20 体の PBR `.glb` モデル・23 項目・egglog 経済検証・3 エンディング＆ Three.js 3D サンドボックス収録（E05 13/13 合格）"
+          "4. 公式パック #11（`neon-drift-3d.kpack`）：20 体の PBR `.glb` モデル・23 項目・egglog 経済検証・3 エンディング＆ Three.js 3D サンドボックス収録（E05 13/13 合格）",
+          "5. ゼロ制限自動アップデーター刷新：4 層並列 CDN チェック（`kirinoloot.com`・GitHub Raw・Releases CDN）＋ Windows システムプロキシ＆SOCKS5 対応で共有 VPN での誤「オフライン」表示を解消"
         ],
         "ko": [
-          "1. GPT-6.3 Astra 장기 자율 콕핏 (Windows 프리뷰): 모델·추론 강도(24h `persistent` 및 `/goal` 복사), 플레이 영상·오디오 QA 첨부, 실행 전 자동 안전 스냅샷 및 원클릭 롤백(`.kirino-workspace/snapshots/`) 지원",
+          "1. GPT-6.3 Astra 장기 자율 콕핏 (전 플랫폼 정식): 모델·추론 강도(24h `persistent` 및 `/goal` 복사), 플레이 영상·오디오 QA 첨부, 실행 전 자동 안전 스냅샷 및 원클릭 롤백(`.kirino-workspace/snapshots/`) 지원",
           "2. 3D 일괄 생산 계약 컴파일러(`kirino asset astra-batch` + MCP #19 `kirino_create_astra_batch_order`): 20종 이상의 미터 바운드·폴리곤 상한·UV·소켓을 2.5K 토큰 미만 캐시 고정 계약으로 컴파일해 272K 과금 절벽 회피",
           "3. 공식 실행형 Skill #3(`kirino-astra-3d-factory.zip`): `check_astra_env.py` · `run_astra_3d_gate.py`로 5모델마다 E01–E06+ 환각 차단 검증 및 5대 엔진 E05 납품 감사 자동화",
-          "4. 공식 템플릿 팩 #11(`neon-drift-3d.kpack`): 20종 PBR `.glb` 모델 · 23 엔티티 · egglog 무한 재화 차단 · 3엔딩 스토리 및 Three.js 3D 샌드박스 포함 (E05 13/13 통과)"
+          "4. 공식 템플릿 팩 #11(`neon-drift-3d.kpack`): 20종 PBR `.glb` 모델 · 23 엔티티 · egglog 무한 재화 차단 · 3엔딩 스토리 및 Three.js 3D 샌드박스 포함 (E05 13/13 통과)",
+          "5. 무제한 자동 업데이터 전면 개편: 4계층 병렬 CDN 확인(`kirinoloot.com` + GitHub Raw + Releases CDN) 및 Windows 시스템 프록시·SOCKS5 지원으로 공유 VPN의 오프라인 오탐 제거"
         ]
       }
     },
