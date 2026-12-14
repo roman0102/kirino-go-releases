@@ -1,20 +1,20 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-12T11:20:00Z",
+  "updated_at": "2026-12-14T12:50:00Z",
   "releases": {
     "stable": {
-      "version": "0.9.0",
-      "tag": "v0.9.0",
+      "version": "0.10.0",
+      "tag": "v0.10.0",
       "prerelease": false,
-      "published_at": "2026-12-12T11:20:00Z",
-      "release_url": "https://github.com/roman0102/kirino-go-releases/releases/tag/v0.9.0",
-      "updater_manifest_url": "https://github.com/roman0102/kirino-go-releases/releases/download/v0.9.0/latest.json",
+      "published_at": "2026-12-14T12:50:00Z",
+      "release_url": "https://github.com/roman0102/kirino-go-releases/releases/tag/v0.10.0",
+      "updater_manifest_url": "https://github.com/roman0102/kirino-go-releases/releases/download/v0.10.0/latest.json",
       "platforms": ["windows", "macos", "linux"],
       "installers": {
-        "windows": "https://github.com/roman0102/kirino-go-releases/releases/download/v0.9.0/Kirino.Go_v0.9.0_x64-setup.exe",
-        "macos_aarch64": "https://github.com/roman0102/kirino-go-releases/releases/download/v0.9.0/Kirino.Go_v0.9.0_aarch64.dmg",
-        "macos_x64": "https://github.com/roman0102/kirino-go-releases/releases/download/v0.9.0/Kirino.Go_v0.9.0_x64.dmg",
-        "linux": "https://github.com/roman0102/kirino-go-releases/releases/download/v0.9.0/Kirino.Go_v0.9.0_amd64.deb"
+        "windows": "https://github.com/roman0102/kirino-go-releases/releases/download/v0.10.0/Kirino.Go_v0.10.0_x64-setup.exe",
+        "macos_aarch64": "https://github.com/roman0102/kirino-go-releases/releases/download/v0.10.0/Kirino.Go_v0.10.0_aarch64.dmg",
+        "macos_x64": "https://github.com/roman0102/kirino-go-releases/releases/download/v0.10.0/Kirino.Go_v0.10.0_x64.dmg",
+        "linux": "https://github.com/roman0102/kirino-go-releases/releases/download/v0.10.0/Kirino.Go_v0.10.0_amd64.deb"
       }
     },
     "preview": null
@@ -618,6 +618,46 @@
     }
   ],
   "patch_notes": [
+    {
+      "version": "0.10.0",
+      "date": "2026-12-14",
+      "title": {
+        "en": "v0.10.0 Real-3D Production Quality Gate, Visual Art Sign-Off, Rig/PBR/Motion/Audio Compiler & E05 Shadow-Mesh Guard (MCP #20)",
+        "zh": "v0.10.0 真实 3D 成品生产质检门禁、人工美术签字拦截、骨骼/PBR/音频编译器与 E05 影子几何体守卫（第 20 号 MCP）",
+        "ja": "v0.10.0 本番 3D 品質ゲート・ビジュアル人間承認・リグ/PBR/音声コンパイラ・E05 シャドウメッシュ監視（MCP #20）",
+        "ko": "v0.10.0 리얼 3D 프로덕션 품질 게이트 · 비주얼 수동 승인 · 리깅/PBR/오디오 컴파일러 · E05 섀도우 지오메트리 가드 (MCP #20)"
+      },
+      "highlights": {
+        "en": [
+          "1. E06+ Real-3D Production Compiler & 7 Quality Tiers (`web_lite`, `stylized_indie`, `hero_character_3d`, `cinematic_ue5`, `environment_3d`, `audio_sfx`, `audio_bgm`): pure-Rust glTF 2.0 `skins`/bones/`JOINTS_0`+`WEIGHTS_0` skin-weight parsing, PBR channel checks (`baseColor`/`normal`/`roughness`/`occlusion`/`emissive`), minimum triangle/material/texture floors, non-empty keyframe animation validation (>= 2 keyframes), and `<1ms` WAV/OGG/FLAC/MP3/M4A audio header inspection",
+          "2. Visual Art Sign-Off Gate & Headless Blender 4-View Turntables: `--mode turntable` renders a 2×2 studio contact sheet (Front 3/4, Side, Back 3/4, Wireframe+Skeleton); assets with `require_art_signoff = true` block `status = \"approved\"` until explicit human review & sign-off, and automatically revoke stale sign-off when replaced with a new version",
+          "3. Honest E05 Delivery Audit Split & Shadow-Geometry Guard: separates Technical Gate (`technical_passed`) from Visual & Motion Art Sign-Off (`X/Y`) + Actor Asset Coverage (`%`) + explicit scope disclaimer; adds `e05_asset_entity_coverage`, `e05_art_signoff_gate`, `e05_audio_env_coverage`, and `e05_ts_shadow_geometry_guard` to catch Three.js runtime `.geometry = new THREE.*Geometry(...)` overrides bypassing E06+",
+          "4. CLI & 20-Tool MCP Server: adds `kirino asset tier`, `kirino asset status/lifecycle --art-signoff --review-sheet`, Blender `turntable` mode, upgraded Astra Batch 3D contracts (injecting `design_brief.toml` visual/motion acceptance criteria), and MCP Tool #20 `kirino_apply_quality_tier`",
+          "5. Desktop 4-Language Production Gate UI: Quality Tier selector, live Rig/PBR/Anim/Audio spec strip, 1-click 4-View Turntable & Human Sign-Off controls in Art & 3D Studio, plus Technical Gate vs Art Sign-Off header in E05 Delivery Audit"
+        ],
+        "zh": [
+          "1. E06+ 真实 3D 成品编译器与 7 档质量标准（`web_lite` / `stylized_indie` / `hero_character_3d` / `cinematic_ue5` / `environment_3d` / `audio_sfx` / `audio_bgm`）：纯 Rust 解析 glTF 2.0 骨骼/蒙皮权重（`JOINTS_0`+`WEIGHTS_0`）、PBR 贴图通道（`baseColor`/`normal`/`roughness`）、最低面数/材质/贴图地板、非空关键帧动画（拒绝 0/1 帧空壳），以及 `<1ms` 纯 Rust 音频头解析（WAV/OGG/FLAC/MP3/M4A）",
+          "2. 人工美术与动作签字门禁 + Headless Blender 四视图审片单：`--mode turntable` 自动渲染 2×2 棚拍审片单（前 3/4、侧视、后 3/4、线框+骨骼）；启用 `require_art_signoff` 后未人工看图签字禁止标记 `approved`，替换新版本文件时自动撤销旧签字",
+          "3. E05 诚实体检分栏与 Three.js 影子几何体守卫：明确拆分「技术体检」vs「人工美术签字（X/Y）」与「角色资产覆盖率（%）」并附带诚实范围声明；新增 `e05_asset_entity_coverage`（拦截多角色硬塞单 GLB）、`e05_audio_env_coverage` 与 `e05_ts_shadow_geometry_guard`（揪出运行时代码替换 `.geometry` 绕过审核）",
+          "4. CLI 与 20 工具 MCP 服务：新增 `kirino asset tier`、`kirino asset status --art-signoff`、升级 Astra 批量 3D 合同自动注入视觉与动作验收标准，以及第 20 号 MCP 工具 `kirino_apply_quality_tier`",
+          "5. 桌面端 4 语言生产门禁界面：美术与 3D 库新增制作标准切换、Rig/PBR/Anim/音频规格条、一键渲染四视图与人工签字按钮，E05 体检弹窗同步升级双轨总览"
+        ],
+        "ja": [
+          "1. E06+ 本番 3D 品質コンパイラ＆7種の品質プリセット（`hero_character_3d`・`stylized_indie`・`environment_3d`・`cinematic_ue5`・`audio_sfx`・`audio_bgm`・`web_lite`）：純 Rust で glTF 2.0 骨格/スキニング・PBR チャンネル・下限ポリゴン・非空アニメーション・WAV/OGG/FLAC/MP3/M4A 音声ヘッダを `<1ms` 検証",
+          "2. 人間ビジュアル承認ゲート＆Blender 4面ターンテーブル：`--mode turntable` で 2×2 スタジオ確認シートを自動生成。`require_art_signoff` 有効時は目視承認なしで `approved` への昇格をブロックし、ファイル差替時に旧承認を自動失効",
+          "3. E05 技術ゲート／アート承認分離＆シャドウジオメトリ監視：技術検証と人間アート承認（X/Y）・キャラ資産カバー率（%）を明確に分離し、Three.js 実行時の `.geometry = new THREE.*Geometry(...)` 上書きを `e05_ts_shadow_geometry_guard` で検出",
+          "4. CLI＆20ツール MCP サーバー：`kirino asset tier`・`--art-signoff`・視覚/モーション受入基準付きの Astra 一括契約・MCP #20 `kirino_apply_quality_tier` を追加",
+          "5. デスクトップ 4言語 UI：品質プリセット切替、リグ/PBR/アニメ/音声スペック表示、4面ターンテーブル＆人間承認ボタン、E05 分離サマリーを搭載"
+        ],
+        "ko": [
+          "1. E06+ 리얼 3D 프로덕션 컴파일러 및 7종 품질 프리셋(`hero_character_3d`, `stylized_indie`, `environment_3d`, `cinematic_ue5`, `audio_sfx`, `audio_bgm`, `web_lite`): 순수 Rust로 glTF 2.0 본/스키닝·PBR 채널·하한 폴리곤·비어있지 않은 키프레임 애니메이션 및 WAV/OGG/FLAC/MP3/M4A 오디오 헤더를 `<1ms` 검증",
+          "2. 비주얼·모션 수동 승인 게이트 및 Blender 4면 턴테이블: `--mode turntable`로 2×2 스튜디오 검수 시트를 자동 렌더링하며, `require_art_signoff` 활성 시 수동 서명 없이는 `approved` 승격을 차단하고 파일 교체 시 기존 승인을 자동 무효화",
+          "3. E05 기술 게이트 / 아트 승인 분리 및 섀도우 지오메트리 가드: 기술 검사와 수동 아트 승인(X/Y)·캐릭터 에셋 커버리지(%)를 명확히 분리하고, Three.js 런타임 `.geometry` 덮어쓰기를 `e05_ts_shadow_geometry_guard`로 감지",
+          "4. CLI 및 20개 MCP 도구: `kirino asset tier`, `--art-signoff`, 시각·모션 기준이 주입된 Astra 배치 계약, MCP #20 `kirino_apply_quality_tier` 추가",
+          "5. 데스크톱 4개 언어 UI: 품질 프리셋 선택기, 리깅/PBR/애니메이션/오디오 스펙 바, 4면 턴테이블·수동 승인 버튼 및 E05 분리 요약 헤더 탑재"
+        ]
+      }
+    },
     {
       "version": "0.9.0",
       "date": "2026-12-12",
