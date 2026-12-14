@@ -1,20 +1,20 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-14T12:50:00Z",
+  "updated_at": "2026-12-14T14:00:00Z",
   "releases": {
     "stable": {
-      "version": "0.10.0",
-      "tag": "v0.10.0",
+      "version": "0.10.1",
+      "tag": "v0.10.1",
       "prerelease": false,
-      "published_at": "2026-12-14T12:50:00Z",
-      "release_url": "https://github.com/roman0102/kirino-go-releases/releases/tag/v0.10.0",
-      "updater_manifest_url": "https://github.com/roman0102/kirino-go-releases/releases/download/v0.10.0/latest.json",
+      "published_at": "2026-12-14T14:00:00Z",
+      "release_url": "https://github.com/roman0102/kirino-go-releases/releases/tag/v0.10.1",
+      "updater_manifest_url": "https://github.com/roman0102/kirino-go-releases/releases/download/v0.10.1/latest.json",
       "platforms": ["windows", "macos", "linux"],
       "installers": {
-        "windows": "https://github.com/roman0102/kirino-go-releases/releases/download/v0.10.0/Kirino.Go_v0.10.0_x64-setup.exe",
-        "macos_aarch64": "https://github.com/roman0102/kirino-go-releases/releases/download/v0.10.0/Kirino.Go_v0.10.0_aarch64.dmg",
-        "macos_x64": "https://github.com/roman0102/kirino-go-releases/releases/download/v0.10.0/Kirino.Go_v0.10.0_x64.dmg",
-        "linux": "https://github.com/roman0102/kirino-go-releases/releases/download/v0.10.0/Kirino.Go_v0.10.0_amd64.deb"
+        "windows": "https://github.com/roman0102/kirino-go-releases/releases/download/v0.10.1/Kirino.Go_v0.10.1_x64-setup.exe",
+        "macos_aarch64": "https://github.com/roman0102/kirino-go-releases/releases/download/v0.10.1/Kirino.Go_v0.10.1_aarch64.dmg",
+        "macos_x64": "https://github.com/roman0102/kirino-go-releases/releases/download/v0.10.1/Kirino.Go_v0.10.1_x64.dmg",
+        "linux": "https://github.com/roman0102/kirino-go-releases/releases/download/v0.10.1/Kirino.Go_v0.10.1_amd64.deb"
       }
     },
     "preview": null
@@ -618,6 +618,38 @@
     }
   ],
   "patch_notes": [
+    {
+      "version": "0.10.1",
+      "date": "2026-12-14",
+      "title": {
+        "en": "v0.10.1 fal.ai 3D Prompt Compiler (`fal_3d`), Meshy/Hunyuan3D/Tripo PBR & Auto-Rig Spec + 3D/Audio E06+ Repair Directives",
+        "zh": "v0.10.1 fal.ai 3D 提示词编译器（`fal_3d`）、Meshy/混元3D/Tripo 参数与自动绑骨单 + 3D/音频 E06+ 自动返修指令",
+        "ja": "v0.10.1 fal.ai 3D プロンプトコンパイラ（`fal_3d`）・Meshy/Hunyuan3D/Tripo 自動リグ仕様・3D/音声 E06+ 修正指示",
+        "ko": "v0.10.1 fal.ai 3D 프롬프트 컴파일러(`fal_3d`) · Meshy/Hunyuan3D/Tripo 자동 리깅 사양 · 3D/오디오 E06+ 수정 지시"
+      },
+      "highlights": {
+        "en": [
+          "1. 6th First-Class Prompt Compiler Target (`fal_3d` — 100% Zero-LLM & Local): automatically compiles Stage 1 3D-ready orthoscopic A-Pose / prop concept prompts (for `fal-ai/nano-banana-pro`), Stage 2 Image-to-3D & Auto-Rigging parameter sheets (`fal-ai/meshy/v7/image-to-3d`, `fal-ai/hunyuan-3d/v3.1/pro/image-to-3d`, `fal-ai/tripo3d`, `fal-ai/meshy/rigging/multi-animation`, or `fal-ai/elevenlabs/sound-effects` for audio), and Stage 3 copy-paste Codex / GPT-6.3 Astra + `fal` MCP + Blender turntable handoff orders",
+          "2. Full 3D / Rig / PBR / Motion / Audio `E06+` Repair Mode: enabling Repair Mode in Desktop Prompt Studio, CLI (`kirino asset prompt --target fal_3d --repair`), or MCP Tool #15 (`kirino_compile_asset_prompt`) automatically translates live 3D violations (`missing_rig`, `missing_pbr_map`, `triangles_below_min`, `missing_animation`, `missing_review_sheet`, `audio_sample_rate_below_min`, etc.) into concrete `fal` + Blender fix directives",
+          "3. Smart `quality_tier` Inheritance & 4-Language Desktop Prompt Studio Cards: selecting any 3D or Audio asset automatically inherits its effective `quality_tier` budget (polycount, PBR maps, bones, required clips), defaults to `fal.ai 3D`, and renders dedicated Stage 2 Pipeline Spec & Stage 3 1-click Copy `fal` MCP Handoff cards"
+        ],
+        "zh": [
+          "1. 新增第 6 大零大模型提示词目标（`fal_3d` · 100% 纯本地零云依赖）：一键编译「第 1 步：3D 重建专用标准 A-Pose / 无阴影定妆图 Prompt（给 `fal-ai/nano-banana-pro`）→ 第 2 步：图生 3D 与自动绑骨参数单（按质量档位自动匹配 Meshy 7 / 混元3D v3.1 / Tripo P2 / 自动绑骨动作 / ElevenLabs 音效）→ 第 3 步：一键复制给 Codex / GPT-6.3 Astra + `fal` MCP + Blender 四视图审片的闭环托管单」",
+          "2. 补齐 3D / 骨骼 / PBR / 动画 / 音频全量 `E06+` 自动返修指令：桌面端提示词工坊、CLI（`kirino asset prompt --target fal_3d --repair`）与 MCP #15（`kirino_compile_asset_prompt`）现可将缺骨骼权重、缺 PBR 贴图、面数超/低标、缺动画、缺四视图、音频采样率不足等报错自动转成精准返修指令",
+          "3. 智能继承 `quality_tier` 预算 + 桌面端 4 语言 `fal.ai 3D` 专属卡片：选中 3D 或音频资产自动切至 `fal.ai 3D` 目标并继承档位预算，直接展示参数总览卡与一键复制 `fal` MCP 托管单"
+        ],
+        "ja": [
+          "1. 第 6 のゼロ LLM プロンプト出力先（`fal_3d`）：Step 1 3D再構成向け A-Pose コンセプト指示文（`fal-ai/nano-banana-pro`）、Step 2 Image-to-3D・PBR・自動リグ仕様（Meshy 7 / Hunyuan3D v3.1 / Tripo P2 / ElevenLabs 音声）、Step 3 Codex / Astra + `fal` MCP + Blender 4面ターンテーブル実行指示を一括コンパイル",
+          "2. 3D・リグ・PBR・モーション・音声 E06+ 自動修正モード：`missing_rig`・`missing_pbr_map`・ポリゴン数・`missing_review_sheet`・音声サンプルレート違反を具体的な `fal`＋Blender 修正指示へ自動変換（Desktop / CLI / MCP #15）",
+          "3. `quality_tier` 予算の自動継承＆デスクトップ 4 言語専用カード：3D/音声アセット選択時に自動で `fal.ai 3D` へ切替し、ワンクリック複製可能な `fal` MCP 指示カードを表示"
+        ],
+        "ko": [
+          "1. 6번째 제로-LLM 프롬프트 타깃(`fal_3d`): 1단계 3D 재구성용 표준 A-Pose 콘셉트 프롬프트(`fal-ai/nano-banana-pro`), 2단계 Image-to-3D·PBR·자동 리깅 사양(Meshy 7 / Hunyuan3D v3.1 / Tripo P2 / ElevenLabs 오디오), 3단계 Codex / Astra + `fal` MCP + Blender 4면 턴테이블 지시서를 한 번에 컴파일",
+          "2. 3D·리깅·PBR·애니메이션·오디오 E06+ 자동 수정 모드: `missing_rig`, `missing_pbr_map`, 폴리곤 예산, `missing_review_sheet`, 오디오 샘플레이트 오류를 구체적인 `fal`+Blender 수정 지시로 자동 변환 (데스크톱 / CLI / MCP #15)",
+          "3. `quality_tier` 예산 자동 상속 및 4개 언어 전용 카드: 3D/오디오 에셋 선택 시 자동으로 `fal.ai 3D`로 전환하고 원클릭 복사 가능한 `fal` MCP 핸드오프 카드를 표시"
+        ]
+      }
+    },
     {
       "version": "0.10.0",
       "date": "2026-12-14",
