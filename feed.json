@@ -1,34 +1,23 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-14T15:08:00Z",
+  "updated_at": "2026-12-14T16:10:00Z",
   "releases": {
     "stable": {
-      "version": "0.10.1",
-      "tag": "v0.10.1",
+      "version": "0.10.2",
+      "tag": "v0.10.2",
       "prerelease": false,
-      "published_at": "2026-12-14T14:00:00Z",
-      "release_url": "https://github.com/roman0102/kirino-go-releases/releases/tag/v0.10.1",
-      "updater_manifest_url": "https://github.com/roman0102/kirino-go-releases/releases/download/v0.10.1/latest.json",
+      "published_at": "2026-12-14T16:10:00Z",
+      "release_url": "https://github.com/roman0102/kirino-go-releases/releases/tag/v0.10.2",
+      "updater_manifest_url": "https://github.com/roman0102/kirino-go-releases/releases/download/v0.10.2/latest.json",
       "platforms": ["windows", "macos", "linux"],
       "installers": {
-        "windows": "https://github.com/roman0102/kirino-go-releases/releases/download/v0.10.1/Kirino.Go_v0.10.1_x64-setup.exe",
-        "macos_aarch64": "https://github.com/roman0102/kirino-go-releases/releases/download/v0.10.1/Kirino.Go_v0.10.1_aarch64.dmg",
-        "macos_x64": "https://github.com/roman0102/kirino-go-releases/releases/download/v0.10.1/Kirino.Go_v0.10.1_x64.dmg",
-        "linux": "https://github.com/roman0102/kirino-go-releases/releases/download/v0.10.1/Kirino.Go_v0.10.1_amd64.deb"
+        "windows": "https://github.com/roman0102/kirino-go-releases/releases/download/v0.10.2/Kirino.Go_v0.10.2_x64-setup.exe",
+        "macos_aarch64": "https://github.com/roman0102/kirino-go-releases/releases/download/v0.10.2/Kirino.Go_v0.10.2_aarch64.dmg",
+        "macos_x64": "https://github.com/roman0102/kirino-go-releases/releases/download/v0.10.2/Kirino.Go_v0.10.2_x64.dmg",
+        "linux": "https://github.com/roman0102/kirino-go-releases/releases/download/v0.10.2/Kirino.Go_v0.10.2_amd64.deb"
       }
     },
-    "preview": {
-      "version": "0.10.2-preview.1",
-      "tag": "v0.10.2-preview.1",
-      "prerelease": true,
-      "published_at": "2026-12-14T15:08:00Z",
-      "release_url": "https://github.com/roman0102/kirino-go-releases/releases/tag/v0.10.2-preview.1",
-      "updater_manifest_url": "https://github.com/roman0102/kirino-go-releases/releases/download/v0.10.2-preview.1/latest.json",
-      "platforms": ["windows"],
-      "installers": {
-        "windows": "https://github.com/roman0102/kirino-go-releases/releases/download/v0.10.2-preview.1/Kirino.Go_v0.10.2-preview.1_x64-setup.exe"
-      }
-    }
+    "preview": null
   },
   "featured_poster": {
     "id": "ash-chronicles-spotlight",
@@ -630,38 +619,42 @@
   ],
   "patch_notes": [
     {
-      "version": "0.10.2-preview.1",
+      "version": "0.10.2",
       "date": "2026-12-14",
       "title": {
-        "en": "v0.10.2-preview.1 (Windows Fast Preview) — Full Three.js Shadow-Mesh Guard, 0/0 Actor Coverage Fix, Quality-Tier Budget Reconciliation & cinematic_ue5 Animation Gate",
-        "zh": "v0.10.2-preview.1（Windows 快速预览版）— 深度 Three.js 影子网格守卫、0/0 角色覆盖率修正、质量档位预算自动消冲突与电影级动画硬门禁",
-        "ja": "v0.10.2-preview.1（Windows プレビュー）— Three.js 実行時メッシュ置換の完全検出・0/0 カバー率修正・品質ティア予算自動整合・cinematic_ue5 アニメ検証強化",
-        "ko": "v0.10.2-preview.1 (Windows 프리뷰) — Three.js 런타임 메시 교체 전수 탐지 · 0/0 커버리지 수정 · 품질 티어 예산 충돌 해소 · cinematic_ue5 애니메이션 게이트 강화"
+        "en": "v0.10.2 Precision Audit Hardening — Deep Three.js Shadow-Mesh Guard (Zero Bundle Duplicates), Honest 0/0 Coverage, Tier Budget Reconciliation, cinematic_ue5 Motion Gate & Smart CLI",
+        "zh": "v0.10.2 审核引擎精准硬化 — 深度 Three.js 影子网格守卫（去重打包与备份）、诚实 0/0 覆盖率、档位预算自动消冲突、电影档动画门禁与智能 CLI",
+        "ja": "v0.10.2 監査エンジン精度強化 — Three.js 実行時メッシュ置換検出（バンドル除外）・0/0 カバー率修正・品質ティア予算自動整合・cinematic_ue5 アニメ門禁・CLI 改善",
+        "ko": "v0.10.2 감사 엔진 정밀 강화 — Three.js 런타임 메시 가드(번들 중복 제거) · 정직한 0/0 커버리지 · 티어 예산 충돌 해소 · cinematic_ue5 모션 게이트 · 스마트 CLI"
       },
       "highlights": {
         "en": [
-          "1. E05 Three.js Shadow-Geometry Guard Upgrade (`e05_ts_shadow_geometry_guard`): scans the entire TypeScript/Web root (not only `src/`) and catches arbitrary non-VFX runtime `.geometry = ...`, `['geometry'] =`, `.geometry.copy(...)`, `Object.assign(..., { geometry: ... })`, and helper swap calls (`replaceGeometry`/`swapMesh`/etc.) with exact site counts",
+          "1. Deep Three.js Shadow-Geometry Guard (`e05_ts_shadow_geometry_guard`): scans the entire TypeScript/Web root (not only `src/`) and catches arbitrary non-VFX runtime `.geometry = ...`, `['geometry'] =`, `.geometry.copy(...)`, `Object.assign(..., { geometry })`, and swap helpers with exact site counts, while automatically skipping Vite/minified bundles and backup/history folders to eliminate duplicate hits",
           "2. Honest `0/0` Actor Asset Coverage (`e05_asset_entity_coverage`): when 0 actor entities are registered, E05 now reports `0%` + `WARN` instead of false `100% PASS` and cross-references `story` speakers / world actors and active 3D character assets",
-          "3. Automatic Quality-Tier Budget Reconciliation & `budget_conflict` Gate: applying a new `quality_tier` (`hero_character_3d`, `cinematic_ue5`, etc.) automatically clears stale legacy scalar overrides (`max_triangles`, `max_materials`, etc.) while keeping custom sockets/bounds, and flags contradictory `min > max` budgets in E06+ and Prompt Compiler",
-          "4. Standalone `cinematic_ue5` & Non-Empty Animation Gate: `cinematic_ue5` now requires core locomotion/combat clips (`idle`, `walk`, `run`, `attack`), and `require_non_empty_animations = true` strictly fails 0-clip or stub-only GLB files even when no clip names are listed"
+          "3. Automatic Quality-Tier Budget Reconciliation & `budget_conflict` Gate: applying a new `quality_tier` (`hero_character_3d`, `cinematic_ue5`, etc.) automatically clears stale legacy scalar overrides (`max_triangles`, `max_materials`, etc.) while keeping custom sockets/bounds, and flags contradictory `min > max` budgets in E06+ and `fal_3d` Prompt Compiler",
+          "4. Standalone `cinematic_ue5` & Non-Empty Animation Gate: `cinematic_ue5` now requires core locomotion/combat clips (`idle`, `walk`, `run`, `attack`), and `require_non_empty_animations = true` strictly fails 0-clip or stub-only GLBs even when no clip names are listed",
+          "5. Ergonomic Agent CLI Upgrades: `kirino audit-engine` now accepts `--engine <ue5|godot|unity|ts|roblox> --engine-dir <PATH>` alongside `--ts`/`--ue5`/`--godot`/`--unity`/`--roblox`, and `kirino asset prompt` without `--id` automatically selects a project's single active (or single failing in `--repair`) asset to inherit its `quality_tier` budget"
         ],
         "zh": [
-          "1. E05 Three.js 影子几何体守卫深度升级（`e05_ts_shadow_geometry_guard`）：全量扫描 TypeScript/Web 工程目录（不再漏扫 `src/` 外脚本），全面捕获任意非粒子对象的 `.geometry = ...`、`['geometry'] =`、`.geometry.copy(...)`、`Object.assign(..., { geometry })` 与网格替换辅助函数，并精确统计替换点位数",
-          "2. 修正 `0/0` 角色覆盖率虚高 100% 假绿（`e05_asset_entity_coverage`）：当工程未登记任何角色实体时，不再误报 `100% PASS`，而是如实输出 `0%` + `WARN` 并交叉提示剧情出场角色与现有 3D 角色资产",
-          "3. 切换 `quality_tier` 自动清理旧版冲突预算 + `budget_conflict` 硬校验：套用 `hero_character_3d` / `cinematic_ue5` 等新档位时自动清除旧的 `max_triangles` / `max_materials` 等标量上限冲突（同时保留挂点/包围盒约束），并在 E06+ 与提示词编译器拦截 `min > max` 倒挂",
-          "4. 补齐 `cinematic_ue5` 动画要求与 0 动画片段硬拦截：`cinematic_ue5` 默认纳入基础动作要求（`idle`/`walk`/`run`/`attack`），且 `require_non_empty_animations = true` 即使未填动作名也会对 0 片段或 1 帧空壳 GLB 直接报 E06+ 错误"
+          "1. E05 Three.js 影子几何体守卫深度升级（`e05_ts_shadow_geometry_guard`）：全量扫描 TypeScript/Web 工程目录（不再漏扫 `src/` 外脚本），全面捕获任意非粒子对象的 `.geometry = ...`、`['geometry'] =`、`.geometry.copy(...)`、`Object.assign(..., { geometry })` 与网格替换函数，并自动排除打包产物（`dist*`/`*.min.js`/哈希 chunk）与历史备份目录，彻底消除重复计数",
+          "2. 修正 `0/0` 角色覆盖率虚高 100% 假绿（`e05_asset_entity_coverage`）：当工程未登记任何角色实体时，不再误报 `100% PASS`，改为如实输出 `0%` + `WARN` 并交叉提示剧情出场角色与现有 3D 角色资产",
+          "3. 切换 `quality_tier` 自动清理旧版冲突预算 + `budget_conflict` 硬校验：套用 `hero_character_3d` / `cinematic_ue5` 等新档位时自动清除旧的 `max_triangles` / `max_materials` 等标量上限冲突（同时保留挂点/包围盒约束），并在 E06+ 与 `fal_3d` 提示词编译器拦截 `min > max` 倒挂",
+          "4. 补齐 `cinematic_ue5` 动画要求与 0 动画片段硬拦截：`cinematic_ue5` 默认纳入基础动作要求（`idle`/`walk`/`run`/`attack`），且 `require_non_empty_animations = true` 即使未填动作名也会对 0 片段或 1 帧空壳 GLB 直接报 E06+ 错误",
+          "5. AI Agent / CLI 顺手度升级：`kirino audit-engine` 正式兼容 `--engine <ue5|godot|unity|ts|roblox> --engine-dir <目录>` 写法；`kirino asset prompt` 省略 `--id` 时自动锁定单活跃资产（或 `--repair` 下唯一报错资产）完整继承质量档位预算"
         ],
         "ja": [
-          "1. E05 Three.js シャドウジオメトリ監視の全面強化（`e05_ts_shadow_geometry_guard`）：`src/` 以外のルートスクリプトも含め、`.geometry = ...`・`.geometry.copy(...)`・`Object.assign`・置換ヘルパー関数による実行時メッシュ差し替えを全数カウント検出",
+          "1. E05 Three.js シャドウジオメトリ監視を全面強化（`e05_ts_shadow_geometry_guard`）：`src/` 以外のソースも全スキャンしつつ、ビルド済みバンドル（`dist*`/`*.min.js`/ハッシュ chunk）やバックアップ履歴フォルダを自動除外し、重複カウントなしで実行時メッシュ差し替えを検出",
           "2. `0/0` キャラ資産カバー率の虚偽 100% 表示を修正：未登録時は `0%` + `WARN` を出力し、ストーリー登場人物や 3D アセットとの未紐付けを警告",
-          "3. `quality_tier` 切替時の旧予算自動整合＆`budget_conflict` 検証：`cinematic_ue5` 等への切替時に古い `max_triangles` / `max_materials` を自動クリアし、`min > max` 矛盾を E06+ とプロンプト出力で防止",
-          "4. `cinematic_ue5` 必須アニメーション＆0クリップ GLB 単独エラー化：`idle`/`walk`/`run`/`attack` を標準要求し、`require_non_empty_animations = true` 時は 0 クリップの GLB を常に E06+ エラーとして検出"
+          "3. `quality_tier` 切替時の旧予算自動整合＆`budget_conflict` 検証：`cinematic_ue5` 等への切替時に古い `max_triangles` / `max_materials` を自動クリアし、`min > max` 矛盾を E06+ と `fal_3d` 出力で防止",
+          "4. `cinematic_ue5` 必須アニメーション＆0クリップ GLB 単独エラー化：`idle`/`walk`/`run`/`attack` を標準要求し、`require_non_empty_animations = true` 時は 0 クリップの GLB を常に E06+ エラーとして検出",
+          "5. CLI 操作性改善：`kirino audit-engine` が `--engine <engine> --engine-dir <dir>` に対応し、`kirino asset prompt` で `--id` 省略時は単一アクティブ／単一エラー資産を自動選択して品質ティアを継承"
         ],
         "ko": [
-          "1. E05 Three.js 섀도우 지오메트리 가드 전면 강화(`e05_ts_shadow_geometry_guard`): `src/` 외부 스크립트까지 전수 스캔하여 `.geometry = ...`, `.geometry.copy(...)`, `Object.assign`, 메시 교체 헬퍼 호출을 정확히 집계",
+          "1. E05 Three.js 섀도우 지오메트리 가드 전면 강화(`e05_ts_shadow_geometry_guard`): `src/` 외부 소스까지 전수 스캔하되 번들 출력(`dist*`/`*.min.js`/해시 청크)과 백업·히스토리 폴더를 자동 제외해 중복 집계 없이 런타임 메시 교체를 검출",
           "2. `0/0` 캐릭터 자산 커버리지 100% 오표시 수정: 미등록 상태에서는 `0%` + `WARN`을 표시하고 스토리 화자 및 3D 캐릭터 에셋 누락을 교차 경고",
-          "3. `quality_tier` 적용 시 구형 예산 자동 정리 및 `budget_conflict` 검사: `cinematic_ue5` 등 새 티어 적용 시 기존 `max_triangles`/`max_materials` 충돌을 자동 정리하고 `min > max` 모순을 E06+ 및 프롬프트 컴파일러에서 차단",
-          "4. `cinematic_ue5` 필수 애니메이션 및 0-클립 GLB 단독 차단: `idle`/`walk`/`run`/`attack`을 기본 요구하며, `require_non_empty_animations = true`일 때 애니메이션 0개인 GLB를 항상 E06+ 오류로 검출"
+          "3. `quality_tier` 적용 시 구형 예산 자동 정리 및 `budget_conflict` 검사: `cinematic_ue5` 등 새 티어 적용 시 기존 `max_triangles`/`max_materials` 충돌을 자동 정리하고 `min > max` 모순을 E06+ 및 `fal_3d` 프롬프트에서 차단",
+          "4. `cinematic_ue5` 필수 애니메이션 및 0-클립 GLB 단독 차단: `idle`/`walk`/`run`/`attack`을 기본 요구하며, `require_non_empty_animations = true`일 때 애니메이션 0개인 GLB를 항상 E06+ 오류로 검출",
+          "5. CLI 편의성 개선: `kirino audit-engine`에서 `--engine <engine> --engine-dir <dir>` 단축 옵션을 지원하며, `kirino asset prompt`에서 `--id` 생략 시 단일 활성/단일 오류 에셋을 자동 선택해 품질 티어를 상속"
         ]
       }
     },
