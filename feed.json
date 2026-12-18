@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-14T16:10:00Z",
+  "updated_at": "2026-12-18T05:55:00Z",
   "releases": {
     "stable": {
       "version": "0.10.2",
@@ -48,6 +48,63 @@
     "action_kind": "showcase"
   },
   "community_packs": [
+    {
+      "id": "kirino-gokart-fleet-17",
+      "title": {
+        "en": "KirinoGo Kart · 17-Kart Web3D Fleet (Playable Live)",
+        "zh": "KirinoGo Kart · 17 车 Web3D 竞速实战包（可在线试玩）",
+        "ja": "KirinoGo Kart · 17車種 Web3D レーシング実証パック（試遊可）",
+        "ko": "KirinoGo Kart · 17차량 Web3D 레이싱 실전 팩 (웹 플레이 가능)"
+      },
+      "author": "KirinoLoot Studio",
+      "genre": "arcade-kart-racer",
+      "category": "action",
+      "engines": [
+        "taptap",
+        "godot",
+        "ue5",
+        "unity",
+        "roblox"
+      ],
+      "tags": [
+        "threejs",
+        "blender",
+        "astra",
+        "3d",
+        "racing",
+        "glb",
+        "e05-verified",
+        "e06-studio"
+      ],
+      "file_name": "kirino-gokart-fleet-17.kpack",
+      "size_bytes": 491676,
+      "sha256": "ddb002c82a180ad9243fd09be0d305602c71da7a33ec877c69379c4e272d9447",
+      "thumb": "./assets/showcase/kirino-gokart-boost.jpg",
+      "featured": true,
+      "is_new": true,
+      "badge": "WEB3D · 17 KARTS · LIVE",
+      "license_badge": "FREE · NON-COMMERCIAL",
+      "play_url": "https://gokart.kirinoloot.com/",
+      "modules": [
+        "17 Karts (11 Live + 6 TV1)",
+        "E01–E03 · 7 Rules",
+        "E06+ 20 Assets"
+      ],
+      "stats": {
+        "en": "17 karts (11 live + 6 TV1) · 9 terrain rules · 20 assets",
+        "zh": "17 辆车（11 现役 + 6 TV1）· 9 地形倍率 · 20 资产",
+        "ja": "17 車種（実装 11 + TV1 6）· 9 路面倍率 · 20 資産",
+        "ko": "17 차량 (실장 11 + TV1 6) · 9 노면 배율 · 20 에셋"
+      },
+      "summary": {
+        "en": "100% free non-commercial Web3D showcase built with Kirino Go + GPT-6.3 Astra + Blender + Three.js (E01–E06+ 0 errors): 17 chubby bubble-dome karts (11 shipped live + 6 locked TV Gen-1), 4WD/6WD rig & AN_Boost contracts, 9 terrain multipliers & 7 egglog economy rules — playable online on PC & mobile.",
+        "zh": "由 Kirino Go + GPT-6.3 Astra + Blender + Three.js 打造的 100% 免费非商业 Web3D 竞速实战包（E01–E06+ 0 报错）：含 17 辆胖胖泡泡舱赛车真源（11 辆现役线上实装 + 6 辆 TV 初代定稿）、4WD/6WD 骨骼与 AN_Boost 契约、9 条地形倍率与 7 条 egglog 经济规则，电脑与手机在线即玩。",
+        "ja": "Kirino Go ＋ GPT-6.3 Astra ＋ Blender ＋ Three.js で制作した完全無料・非商用の Web3D レーシング実証パック（E01–E06+ エラー 0）：全 17 車種（稼働中 11 種＋TV 初代 6 種）、4WD/6WD リグ＆AN_Boost 契約、9 路面倍率と 7 egglog 規則を収録。PC・スマホで今すぐ試遊可能。",
+        "ko": "Kirino Go + GPT-6.3 Astra + Blender + Three.js로 제작한 100% 무료 비상업 Web3D 레이싱 실증 팩(E01–E06+ 오류 0): 17종 버블돔 카트(라이브 11종 + TV 1세대 6종), 4WD/6WD 리그 및 AN_Boost 계약, 9개 노면 배율과 7개 egglog 경제 규칙 포함 — PC·모바일 즉시 플레이."
+      },
+      "kpack_url": "https://raw.githubusercontent.com/roman0102/kirino-go-releases/main/packs/kirino-gokart-fleet-17.kpack",
+      "detail_url": "https://kirinoloot.com/go#showcase-gokart"
+    },
     {
       "id": "neon-drift-3d",
       "title": {
